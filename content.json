@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T13:43:16Z",
+  "updatedAt": "2026-12-11T22:53:39Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2073,
-    "versionName": "1.22.1",
+    "versionCode": 2074,
+    "versionName": "1.23.0",
     "mandatory": false,
-    "notes": "Pengaturan dikelompokkan menjadi Akun, Preferensi, Aktivitas & hadiah, AI & konektivitas, dan Perangkat. Teks tur menu mengikuti bahasa.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.1/Coomfy-1.22.1-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.1/Coomfy-1.22.1-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.1/Coomfy-1.22.1-x86_64.apk"
+    "notes": "Keamanan > Biometrik: kunci aplikasi dengan sidik jari, wajah, atau PIN perangkat.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-x86_64.apk"
   }
 }
