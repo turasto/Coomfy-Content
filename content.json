@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:39:05Z",
+  "updatedAt": "2026-12-11T12:44:03Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2066,
-    "versionName": "1.20.2",
+    "versionCode": 2067,
+    "versionName": "1.20.3",
     "mandatory": false,
-    "notes": "Ringkasan level, poin, dan badge di kartu avatar Profil; ketuk untuk membuka Rewards & Poin.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.2/Coomfy-1.20.2-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.2/Coomfy-1.20.2-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.2/Coomfy-1.20.2-x86_64.apk"
+    "notes": "Menu Profil > Cek pembaruan dan versi dinamis di Bantuan & tentang.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.3/Coomfy-1.20.3-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.3/Coomfy-1.20.3-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.3/Coomfy-1.20.3-x86_64.apk"
   }
 }
