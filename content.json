@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:49:50Z",
+  "updatedAt": "2026-12-11T12:58:11Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2068,
-    "versionName": "1.20.4",
+    "versionCode": 2069,
+    "versionName": "1.21.0",
     "mandatory": false,
-    "notes": "Cek pembaruan menampilkan dialog hasil, ringkasan rewards di kartu profil.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.4/Coomfy-1.20.4-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.4/Coomfy-1.20.4-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.4/Coomfy-1.20.4-x86_64.apk"
+    "notes": "Menu Profil kini hanya ProfilMe, MySpace, Pengaturan, dan My Subscription. Submenu lain ada di halaman Pengaturan baru.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.0/Coomfy-1.21.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.0/Coomfy-1.21.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.0/Coomfy-1.21.0-x86_64.apk"
   }
 }
