@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T22:53:39Z",
+  "updatedAt": "2026-12-11T23:40:01Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2074,
-    "versionName": "1.23.0",
+    "versionCode": 2075,
+    "versionName": "1.24.0",
     "mandatory": false,
-    "notes": "Keamanan > Biometrik: kunci aplikasi dengan sidik jari, wajah, atau PIN perangkat.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.23.0/Coomfy-1.23.0-x86_64.apk"
+    "notes": "MySpace baru (MyNotes, MyStorage, MyAsset, Analytics), ProfileMe kompak dengan avatar/banner, share MyStorage ke chat/feed/aplikasi lain, lampiran chat dari MyStorage, poin gamifikasi otomatis.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.0/Coomfy-1.24.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.0/Coomfy-1.24.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.0/Coomfy-1.24.0-x86_64.apk"
   }
 }
