@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T13:23:17Z",
+  "updatedAt": "2026-12-11T13:37:24Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2070,
-    "versionName": "1.21.1",
+    "versionCode": 2072,
+    "versionName": "1.22.0",
     "mandatory": false,
-    "notes": "Cek pembaruan dan Bantuan & tentang kini digabung menjadi Tentang & pembaruan di halaman Pengaturan.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.1/Coomfy-1.21.1-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.1/Coomfy-1.21.1-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.21.1/Coomfy-1.21.1-x86_64.apk"
+    "notes": "Pengaturan lengkap: Reminders, visibilitas profil, konektor, integrasi, MCP, AI, gamifikasi, perangkat & HT. Ubah profil dengan avatar, email, nomor, zona waktu, GPS. Tur menu diperbarui.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.0/Coomfy-1.22.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.0/Coomfy-1.22.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.22.0/Coomfy-1.22.0-x86_64.apk"
   }
 }
