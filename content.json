@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:14:27Z",
+  "updatedAt": "2026-12-11T12:21:52Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 64,
-    "versionName": "1.19.5",
+    "versionCode": 2064,
+    "versionName": "1.20.0",
     "mandatory": false,
-    "notes": "Updater memakai GitHub Contents API agar versi selalu segar, peta Komunitas/Acara full-screen, lokasi GPS di peta, filter dropdown, checkout Midtrans Core.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.19.4/Coomfy-1.19.4-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.19.4/Coomfy-1.19.4-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.19.4/Coomfy-1.19.4-x86_64.apk"
+    "notes": "Profil pengguna native (avatar feed/chat), peta Komunitas/Acara full-screen, lokasi GPS, filter dropdown, checkout Midtrans Core, in-app updater.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.0/Coomfy-1.20.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.0/Coomfy-1.20.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.20.0/Coomfy-1.20.0-x86_64.apk"
   }
 }
