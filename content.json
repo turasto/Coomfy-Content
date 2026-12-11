@@ -4,8 +4,8 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 62,
-    "versionName": "1.19.3",
+    "versionCode": 63,
+    "versionName": "1.19.4",
     "mandatory": false,
     "notes": "In-app updater, peta Komunitas/Acara full-screen, tombol lokasi di peta, filter dropdown, checkout langganan Midtrans Core.",
     "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.19.3/Coomfy-1.19.3-arm64-v8a.apk",
