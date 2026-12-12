@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2090,
-    "versionName": "1.25.10",
+    "versionCode": 2095,
+    "versionName": "1.26.0",
     "mandatory": false,
-    "notes": "Bento 3 berjajar, Pengumuman komunitas, tipografi Finance, kontras Superdark, lazy loading, optimasi memori.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.10/Coomfy-1.25.10-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.10/Coomfy-1.25.10-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.10/Coomfy-1.25.10-x86_64.apk"
+    "notes": "Galeri AI pengelompokan wajah, voice note chat, hapus/salin pesan, deteksi nomor, feed detail ala X, reply swipe, auto-scroll chat, kirim semua jenis file.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.0/Coomfy-1.26.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.0/Coomfy-1.26.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.0/Coomfy-1.26.0-x86_64.apk"
   }
 }
