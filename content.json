@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2099,
-    "versionName": "1.26.4",
+    "versionCode": 2100,
+    "versionName": "1.26.5",
     "mandatory": false,
-    "notes": "Login OTP: keyboard muncul otomatis setelah kembali dari WhatsApp. Voice note diputar lokal, swipe reply, komunitas search-first grid.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.4/Coomfy-1.26.4-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.4/Coomfy-1.26.4-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.4/Coomfy-1.26.4-x86_64.apk"
+    "notes": "MyStorage default thumbnail; pesan error upload menampilkan penyebab asli.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-x86_64.apk"
   }
 }
