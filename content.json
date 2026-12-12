@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T00:12:36Z",
+  "updatedAt": "2026-12-12T00:33:41Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2077,
-    "versionName": "1.24.2",
+    "versionCode": 2080,
+    "versionName": "1.25.0",
     "mandatory": false,
-    "notes": "ProfileMe: link preview otomatis dan media gambar/video tampil seperti Home.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.2/Coomfy-1.24.2-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.2/Coomfy-1.24.2-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.24.2/Coomfy-1.24.2-x86_64.apk"
+    "notes": "Tema Superdark, gerbang Ketentuan Layanan, Cover Flow TV/Radio melingkar, MySpace baru, ProfileMe ringkas, share MyStorage.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.0/Coomfy-1.25.0-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.0/Coomfy-1.25.0-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.25.0/Coomfy-1.25.0-x86_64.apk"
   }
 }
