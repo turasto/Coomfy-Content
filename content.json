@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2096,
-    "versionName": "1.26.1",
+    "versionCode": 2098,
+    "versionName": "1.26.3",
     "mandatory": false,
-    "notes": "MyStorage List/Grid/Thumbnail, upload banyak file dengan progress, chat & feed detail.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.1/Coomfy-1.26.1-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.1/Coomfy-1.26.1-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.1/Coomfy-1.26.1-x86_64.apk"
+    "notes": "Voice note diterima bisa diputar, swipe kanan untuk balas, komunitas search-first grid, MyStorage List/Grid/Thumbnail + multi-upload.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.3/Coomfy-1.26.3-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.3/Coomfy-1.26.3-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.3/Coomfy-1.26.3-x86_64.apk"
   }
 }
