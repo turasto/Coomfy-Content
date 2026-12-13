@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2100,
-    "versionName": "1.26.5",
+    "versionCode": 2101,
+    "versionName": "1.26.6",
     "mandatory": false,
-    "notes": "MyStorage default thumbnail; pesan error upload menampilkan penyebab asli.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.5/Coomfy-1.26.5-x86_64.apk"
+    "notes": "Perbaikan ANR: decode base64 gambar di isolate, batas decode thumbnail, RepaintBoundary feed.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.6/Coomfy-1.26.6-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.6/Coomfy-1.26.6-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.26.6/Coomfy-1.26.6-x86_64.apk"
   }
 }
