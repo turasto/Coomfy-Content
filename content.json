@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2109,
-    "versionName": "1.27.4",
+    "versionCode": 2111,
+    "versionName": "1.27.6",
     "mandatory": false,
-    "notes": "Menu chat komunitas kembali ke tampilan ringkas (Chat, Ruang, Acara, Anggota, Dokumen). Landing lengkap (Beranda, Rooms, Events, Anggota, YouTube, Kreator, Premium) hanya lewat menu Komunitas.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-x86_64.apk"
+    "notes": "Tab SOS komunitas (tahan 5 detik) saat fitur SOS aktif; perbaikan kontras tema dark & superdark di chat dan menu.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-x86_64.apk"
   }
 }
