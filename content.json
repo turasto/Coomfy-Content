@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2111,
-    "versionName": "1.27.6",
+    "versionCode": 2112,
+    "versionName": "1.27.7",
     "mandatory": false,
-    "notes": "Tab SOS komunitas (tahan 5 detik) saat fitur SOS aktif; perbaikan kontras tema dark & superdark di chat dan menu.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.6/Coomfy-1.27.6-x86_64.apk"
+    "notes": "SOS: tekan tahan 3 detik, progress berbasis waktu, timeout lokasi lebih cepat.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-x86_64.apk"
   }
 }
