@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T04:09:00Z",
+  "updatedAt": "2026-12-14T11:32:50Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2112,
-    "versionName": "1.27.7",
+    "versionCode": 2114,
+    "versionName": "1.27.9",
     "mandatory": false,
-    "notes": "SOS: tekan tahan 3 detik, progress berbasis waktu, timeout lokasi lebih cepat.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.7/Coomfy-1.27.7-x86_64.apk"
+    "notes": "MyStorage: urutkan berkas berdasarkan Nama, Ukuran, Modifikasi, dan Diunggah (naik/turun). SOS: suara peringatan 5 menit dengan tombol Matikan suara, chat komunitas berubah merah 1 menit, deteksi SOS dari notifikasi.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-x86_64.apk"
   }
 }
