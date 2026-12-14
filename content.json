@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T11:32:50Z",
+  "updatedAt": "2026-12-14T11:39:47Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2114,
-    "versionName": "1.27.9",
+    "versionCode": 2115,
+    "versionName": "1.27.10",
     "mandatory": false,
-    "notes": "MyStorage: urutkan berkas berdasarkan Nama, Ukuran, Modifikasi, dan Diunggah (naik/turun). SOS: suara peringatan 5 menit dengan tombol Matikan suara, chat komunitas berubah merah 1 menit, deteksi SOS dari notifikasi.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.9/Coomfy-1.27.9-x86_64.apk"
+    "notes": "Talkie (Push-to-Talk) native dari coomfy-ptt: tombol Home Chat berubah menjadi Talkie, saluran publik/komunitas/darurat via LiveKit, mode tahan & kunci TX, auto-connect dengan token sesi, pairing 6 digit bila belum login. Termasuk sort MyStorage dan suara/peringatan SOS.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.10/Coomfy-1.27.10-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.10/Coomfy-1.27.10-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.10/Coomfy-1.27.10-x86_64.apk"
   }
 }
