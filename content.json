@@ -4,12 +4,12 @@
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2108,
-    "versionName": "1.27.3",
+    "versionCode": 2109,
+    "versionName": "1.27.4",
     "mandatory": false,
-    "notes": "Community landing baru (Beranda, Rooms, Events dengan kartu/kalender/peta + buat acara, Anggota, YouTube, Kreator, Premium), pengaturan komunitas lengkap, persetujuan anggota, pemilih lokasi peta, konten kreator dengan gambar, tombol web/share/pengaturan di banner.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.3/Coomfy-1.27.3-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.3/Coomfy-1.27.3-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.3/Coomfy-1.27.3-x86_64.apk"
+    "notes": "Menu chat komunitas kembali ke tampilan ringkas (Chat, Ruang, Acara, Anggota, Dokumen). Landing lengkap (Beranda, Rooms, Events, Anggota, YouTube, Kreator, Premium) hanya lewat menu Komunitas.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.27.4/Coomfy-1.27.4-x86_64.apk"
   }
 }
