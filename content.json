@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T12:19:56Z",
+  "updatedAt": "2026-12-14T12:32:58Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2116,
-    "versionName": "1.28.0",
+    "versionCode": 2117,
+    "versionName": "1.28.1",
     "mandatory": false,
-    "notes": "Talkie: suara HT (squelch/roger beep), mode background + mini bar, mapping tombol hardware PTT. Live chat TV/Radio gaya TikTok: MQTT diperbaiki, gift (Bunga, Boneka, King, dll), love mengapung, jumlah penonton. Edit meeting: tambah/kurangi peserta.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.0/Coomfy-1.28.0-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.0/Coomfy-1.28.0-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.0/Coomfy-1.28.0-x86_64.apk"
+    "notes": "Onboarding penyimpanan wajib (Google Drive / CDrive) setelah login WhatsApp, auto Google Drive untuk login Google, gate penyimpanan untuk login tanpa provider, checkout CDrive (Play Billing di build Play, Midtrans di sideload).",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.1/Coomfy-1.28.1-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.1/Coomfy-1.28.1-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.1/Coomfy-1.28.1-x86_64.apk"
   }
 }
