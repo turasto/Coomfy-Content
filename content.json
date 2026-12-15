@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T01:21:28Z",
+  "updatedAt": "2026-12-15T07:59:06Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2124,
-    "versionName": "1.28.7",
+    "versionCode": 2126,
+    "versionName": "1.28.9",
     "mandatory": false,
-    "notes": "Jingle logo saat splash; tombol Next onboarding stabil.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.7/Coomfy-1.28.7-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.7/Coomfy-1.28.7-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.7/Coomfy-1.28.7-x86_64.apk"
+    "notes": "Buat komunitas native: wizard lengkap + pembayaran Midtrans.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.9/Coomfy-1.28.9-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.9/Coomfy-1.28.9-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.9/Coomfy-1.28.9-x86_64.apk"
   }
 }
