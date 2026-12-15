@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T00:03:07Z",
+  "updatedAt": "2026-12-15T00:52:02Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2118,
-    "versionName": "1.28.2",
+    "versionCode": 2120,
+    "versionName": "1.28.3",
     "mandatory": false,
-    "notes": "Talkie: tombol PTT dinaikkan, daftar peserta di bawah PTT, teks hardware/background dihapus.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.2/Coomfy-1.28.2-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.2/Coomfy-1.28.2-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.2/Coomfy-1.28.2-x86_64.apk"
+    "notes": "Hapus layanan aksesibilitas Oxie Baca Layar (kepatuhan Play).",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.3/Coomfy-1.28.3-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.3/Coomfy-1.28.3-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.28.3/Coomfy-1.28.3-x86_64.apk"
   }
 }
