@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T15:32:06Z",
+  "updatedAt": "2026-12-15T16:22:39Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2129,
-    "versionName": "1.30.0",
+    "versionCode": 2130,
+    "versionName": "1.30.1",
     "mandatory": false,
-    "notes": "Finance Shop katalog produk digital dinamis + tambah transaksi; MySpace: penyimpanan gabungan Google Drive + CDrive, perbaikan Kewajiban, aksi aset, MyNotes baca suara & pembaca catatan, Family Hub pohon keluarga + pairing akun Coomfy; Feed & ProfileMe: media viewer geser vertikal ala X.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.0/Coomfy-1.30.0-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.0/Coomfy-1.30.0-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.0/Coomfy-1.30.0-x86_64.apk"
+    "notes": "Komunitas: tab Premium kini mengikuti web - katalog fitur gratis/premium/belum tersedia, pilih fitur, pilih pembayar (personal/komunitas), paket kapasitas anggota, checkout Midtrans Snap, pemulihan pembayaran tertunda, dan riwayat pembelian.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.1/Coomfy-1.30.1-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.1/Coomfy-1.30.1-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.1/Coomfy-1.30.1-x86_64.apk"
   }
 }
