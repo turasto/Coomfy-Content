@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T11:07:03Z",
+  "updatedAt": "2026-12-16T12:45:23Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2133,
-    "versionName": "1.30.4",
+    "versionCode": 2134,
+    "versionName": "1.30.5",
     "mandatory": false,
-    "notes": "SOS: tombol matikan suara menghapus warning & warna merah; SOS baru dari siapa pun (termasuk pengirim yang sama) berbunyi & tampil lagi. Fitur komunitas yang aktif lewat Premium (termasuk SOS) langsung muncul di tab/landing komunitas dan tab SOS di chat. Teks detail feed disamakan dengan feed Home.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.4/Coomfy-1.30.4-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.4/Coomfy-1.30.4-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.4/Coomfy-1.30.4-x86_64.apk"
+    "notes": "ProfileMe: feed bisa dibuka layar penuh (detail postingan + media viewer) sama seperti Home dan gambar/ media tampil lengkap. Avatar postingan baru langsung tampil tanpa menunggu lama. Radio tetap berbunyi saat aplikasi ke background/Home atau layar terkunci.",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.5/Coomfy-1.30.5-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.5/Coomfy-1.30.5-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.5/Coomfy-1.30.5-x86_64.apk"
   }
 }
