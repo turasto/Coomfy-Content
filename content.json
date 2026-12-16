@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-16T13:13:45Z",
+    "updatedAt":  "2026-12-16T14:01:27Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2135,
-                "versionName":  "1.30.6",
+                "versionCode":  2139,
+                "versionName":  "1.30.10",
                 "mandatory":  false,
-                "notes":  "MyStorage: tab All, Google, dan CDrive untuk memisahkan berkas tiap penyimpanan, plus kartu volume CDrive dan Google Drive di bagian atas. OXIE: tombol pengaturan dan rekam tampil langsung, MCP terhubung otomatis, fitur rekaman/Jarvis aktif. MyNotes: rekam suara langsung dari catatan seperti Jarvis dan pemutar audio lengkap (play/pause, slider, durasi) untuk rekaman lama maupun baru.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.6/Coomfy-1.30.6-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.6/Coomfy-1.30.6-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.6/Coomfy-1.30.6-x86_64.apk"
+                "notes":  "Banyak pembaruan: Finance Bills kini mendukung pembayaran Midtrans QRIS/Virtual Account dengan desain ala web, plus tagihan perpanjangan fitur premium komunitas. MyNotes: buat MyForm (pertanyaan + pilihan jawaban), bagikan ke Feeds, jawaban otomatis masuk ke MyNotes pemilik form. MySubscription: tombol Hentikan langganan. Talkie: otomatis tersambung lagi ke channel terakhir setelah dihentikan. Share feed kini menyertakan link dan konten; video Feed lebih hemat ukuran; status video lebih cepat dimuat, bisa di-swipe, dan berhenti saat timer selesai.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.10/Coomfy-1.30.10-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.10/Coomfy-1.30.10-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.10/Coomfy-1.30.10-x86_64.apk"
             }
 }
