@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T06:36:27Z",
+  "updatedAt": "2026-12-16T10:39:53Z",
   "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
   "eventsApi": "https://nusaevent.nexolab.id/api",
   "app": {
-    "versionCode": 2131,
-    "versionName": "1.30.2",
+    "versionCode": 2132,
+    "versionName": "1.30.3",
     "mandatory": false,
-    "notes": "Perbaikan background/resume: task Coomfy dipertahankan saat berpindah aplikasi (singleTask), state restoration, tab terakhir dipulihkan, cache startup lebih cepat, dan largeHeap untuk mengurangi restart paksa.",
-    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.2/Coomfy-1.30.2-arm64-v8a.apk",
-    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.2/Coomfy-1.30.2-armeabi-v7a.apk",
-    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.2/Coomfy-1.30.2-x86_64.apk"
+    "notes": "Feed detail: menyamakan ketebalan dan ukuran teks postingan dengan feed di Home (regular, 13.5/1.35).",
+    "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.3/Coomfy-1.30.3-arm64-v8a.apk",
+    "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.3/Coomfy-1.30.3-armeabi-v7a.apk",
+    "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.3/Coomfy-1.30.3-x86_64.apk"
   }
 }
