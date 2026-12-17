@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-17T00:42:10Z",
+    "updatedAt":  "2026-12-17T01:52:55Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2142,
-                "versionName":  "1.30.13",
+                "versionCode":  2143,
+                "versionName":  "1.30.14",
                 "mandatory":  false,
-                "notes":  "MyStorage: perbaikan hapus folder (termasuk isi), operasi file/folder di Google Drive, folder dan file Coomfy tercermin di Google Drive, volume Google Drive real-time. Perekam MyNotes: tombol Mulai Rekam (tidak auto-start), pilihan Simpan/Buang setelah Stop. MyNotes: tab Rekaman untuk daftar rekaman. Termasuk fitur 1.30.12.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-x86_64.apk"
+                "notes":  "MyStorage CDrive: hapus folder sekarang berfungsi dan otomatis menghapus seluruh berkas serta subfolder di dalamnya (sebelumnya folder non-kosong ditolak). Perubahan Google Drive dibatalkan/dibiarkan seperti semula. Termasuk perbaikan 1.30.13: perekam MyNotes ada tombol Mulai Rekam dan pilihan Simpan/Buang setelah Stop, MyNotes punya tab Rekaman.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-x86_64.apk"
             }
 }
