@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-17T01:52:55Z",
+    "updatedAt":  "2026-12-17T13:01:48Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2143,
-                "versionName":  "1.30.14",
+                "versionCode":  2144,
+                "versionName":  "1.30.15",
                 "mandatory":  false,
-                "notes":  "MyStorage CDrive: hapus folder sekarang berfungsi dan otomatis menghapus seluruh berkas serta subfolder di dalamnya (sebelumnya folder non-kosong ditolak). Perubahan Google Drive dibatalkan/dibiarkan seperti semula. Termasuk perbaikan 1.30.13: perekam MyNotes ada tombol Mulai Rekam dan pilihan Simpan/Buang setelah Stop, MyNotes punya tab Rekaman.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.14/Coomfy-1.30.14-x86_64.apk"
+                "notes":  "Perbaikan performa halaman Tasks: query agenda di backend kini memakai index (tidak scan seluruh tabel settings) dan events komunitas diambil dalam satu query; aplikasi hanya meminta data tasks (tidak lagi menarik events yang tidak dipakai) serta menampilkan indikator Memuat agenda saat data awal belum siap. Termasuk perbaikan 1.30.13/1.30.14.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-x86_64.apk"
             }
 }
