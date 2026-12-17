@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-17T13:01:48Z",
+    "updatedAt":  "2026-12-17T13:29:34Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2144,
-                "versionName":  "1.30.15",
+                "versionCode":  2145,
+                "versionName":  "1.30.16",
                 "mandatory":  false,
-                "notes":  "Perbaikan performa halaman Tasks: query agenda di backend kini memakai index (tidak scan seluruh tabel settings) dan events komunitas diambil dalam satu query; aplikasi hanya meminta data tasks (tidak lagi menarik events yang tidak dipakai) serta menampilkan indikator Memuat agenda saat data awal belum siap. Termasuk perbaikan 1.30.13/1.30.14.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.15/Coomfy-1.30.15-x86_64.apk"
+                "notes":  "Tasks: mengembalikan permintaan data agenda ke endpoint standar seperti sebelumnya (tanpa parameter tambahan) sehingga Tasks kembali termuat normal; indikator Memuat agenda tetap ada. Backend dibatalkan ke commit cb59774 (tanpa perubahan backend).",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-x86_64.apk"
             }
 }
