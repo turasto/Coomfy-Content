@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-16T23:08:34Z",
+    "updatedAt":  "2026-12-17T00:42:10Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2141,
-                "versionName":  "1.30.12",
+                "versionCode":  2142,
+                "versionName":  "1.30.13",
                 "mandatory":  false,
-                "notes":  "MyNotes: geser kiri/kanan saat membaca catatan untuk pindah ke catatan lain, dan tombol hapus catatan otomatis menghapus rekaman/media terlampir. MyForm: tombol Simpan MyForm yang jelas di bawah. Family Hub: pairing anggota pohon keluarga otomatis menghubungkan pertemanan (atribut Teman + relasi keluarga seperti Anak/Ayah/Ibu/Pasangan/Saudara). Termasuk semua fitur 1.30.10/1.30.11.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.12/Coomfy-1.30.12-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.12/Coomfy-1.30.12-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.12/Coomfy-1.30.12-x86_64.apk"
+                "notes":  "MyStorage: perbaikan hapus folder (termasuk isi), operasi file/folder di Google Drive, folder dan file Coomfy tercermin di Google Drive, volume Google Drive real-time. Perekam MyNotes: tombol Mulai Rekam (tidak auto-start), pilihan Simpan/Buang setelah Stop. MyNotes: tab Rekaman untuk daftar rekaman. Termasuk fitur 1.30.12.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.13/Coomfy-1.30.13-x86_64.apk"
             }
 }
