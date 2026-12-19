@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T16:32:02Z",
+    "updatedAt":  "2026-12-19T16:55:28Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2148,
-                "versionName":  "1.30.19",
+                "versionCode":  2149,
+                "versionName":  "1.30.20",
                 "mandatory":  false,
-                "notes":  "Login Google: menambahkan verifikasi keamanan Cloudflare Turnstile (WebView native kecil) dan mengirim turnstileToken ke endpoint login Google agar login Google kembali berfungsi setelah proteksi Cloudflare di web. Login WhatsApp/OTP tidak berubah. Termasuk fitur 1.30.18 (MyFinancial, swipe detail task, menu Religi/Al-Qur\u0027an/Kiblat).",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-x86_64.apk"
+                "notes":  "Rollback: menghapus verifikasi Cloudflare Turnstile berbasis WebView dari alur login Google dan mengembalikan alur login native sebelumnya tanpa WebView. Fitur 1.30.18 (MyFinancial, swipe detail task, menu Religi/Al-Qur\u0027an/Kiblat) tetap ada.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-x86_64.apk"
             }
 }
