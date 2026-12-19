@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-17T13:29:34Z",
+    "updatedAt":  "2026-12-19T15:40:56Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2145,
-                "versionName":  "1.30.16",
+                "versionCode":  2147,
+                "versionName":  "1.30.18",
                 "mandatory":  false,
-                "notes":  "Tasks: mengembalikan permintaan data agenda ke endpoint standar seperti sebelumnya (tanpa parameter tambahan) sehingga Tasks kembali termuat normal; indikator Memuat agenda tetap ada. Backend dibatalkan ke commit cb59774 (tanpa perubahan backend).",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.16/Coomfy-1.30.16-x86_64.apk"
+                "notes":  "MySpace: menu MyAsset, Kewajiban/Debts, dan Analytics digabung menjadi satu menu MyFinancial dengan tab Aset, Kewajiban, dan Analytics. Task detail: geser kiri/kanan untuk pindah ke agenda sebelumnya/sesudahnya. MySpace: tambah menu Religi (pilih Islam, Kristen, Budha, Hindu, Katolik); untuk Islam tersedia Al-Quran (114 surah, pencarian, terjemah Indonesia) dan Kiblat (kompas arah kiblat dari lokasi); agama lain tampil Coming soon menunggu masukan komunitas.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-x86_64.apk"
             }
 }
