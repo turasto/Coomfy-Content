@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T15:40:56Z",
+    "updatedAt":  "2026-12-19T16:32:02Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2147,
-                "versionName":  "1.30.18",
+                "versionCode":  2148,
+                "versionName":  "1.30.19",
                 "mandatory":  false,
-                "notes":  "MySpace: menu MyAsset, Kewajiban/Debts, dan Analytics digabung menjadi satu menu MyFinancial dengan tab Aset, Kewajiban, dan Analytics. Task detail: geser kiri/kanan untuk pindah ke agenda sebelumnya/sesudahnya. MySpace: tambah menu Religi (pilih Islam, Kristen, Budha, Hindu, Katolik); untuk Islam tersedia Al-Quran (114 surah, pencarian, terjemah Indonesia) dan Kiblat (kompas arah kiblat dari lokasi); agama lain tampil Coming soon menunggu masukan komunitas.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.18/Coomfy-1.30.18-x86_64.apk"
+                "notes":  "Login Google: menambahkan verifikasi keamanan Cloudflare Turnstile (WebView native kecil) dan mengirim turnstileToken ke endpoint login Google agar login Google kembali berfungsi setelah proteksi Cloudflare di web. Login WhatsApp/OTP tidak berubah. Termasuk fitur 1.30.18 (MyFinancial, swipe detail task, menu Religi/Al-Qur\u0027an/Kiblat).",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.19/Coomfy-1.30.19-x86_64.apk"
             }
 }
