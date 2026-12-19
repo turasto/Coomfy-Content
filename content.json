@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T16:55:28Z",
+    "updatedAt":  "2026-12-19T17:21:39Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2149,
-                "versionName":  "1.30.20",
+                "versionCode":  2150,
+                "versionName":  "1.31.0",
                 "mandatory":  false,
-                "notes":  "Rollback: menghapus verifikasi Cloudflare Turnstile berbasis WebView dari alur login Google dan mengembalikan alur login native sebelumnya tanpa WebView. Fitur 1.30.18 (MyFinancial, swipe detail task, menu Religi/Al-Qur\u0027an/Kiblat) tetap ada.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.30.20/Coomfy-1.30.20-x86_64.apk"
+                "notes":  "Religi Islam (tema hijau): Al-Quran dengan murottal 6 qari, terjemahan Indonesia/Inggris, pencarian ayat Arab/Indonesia/Inggris, tafsir Kemenag RI \u0026 Jalalayn, simpan bacaan terakhir (lanjutkan bacaan), Jadwal Sholat + notifikasi adzan (suara adzan, pengingat 7 hari), Kiblat. Agama lain: Kristen \u0026 Katolik (Alkitab WEB + doa), Hindu (Bhagavad Gita + mantra), Budha (Dhammapada + doa/meditasi). Pilihan agama disimpan lokal di perangkat.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-x86_64.apk"
             }
 }
