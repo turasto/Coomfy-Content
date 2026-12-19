@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T17:21:39Z",
+    "updatedAt":  "2026-12-19T23:12:55Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2150,
-                "versionName":  "1.31.0",
+                "versionCode":  2151,
+                "versionName":  "1.32.0",
                 "mandatory":  false,
-                "notes":  "Religi Islam (tema hijau): Al-Quran dengan murottal 6 qari, terjemahan Indonesia/Inggris, pencarian ayat Arab/Indonesia/Inggris, tafsir Kemenag RI \u0026 Jalalayn, simpan bacaan terakhir (lanjutkan bacaan), Jadwal Sholat + notifikasi adzan (suara adzan, pengingat 7 hari), Kiblat. Agama lain: Kristen \u0026 Katolik (Alkitab WEB + doa), Hindu (Bhagavad Gita + mantra), Budha (Dhammapada + doa/meditasi). Pilihan agama disimpan lokal di perangkat.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.31.0/Coomfy-1.31.0-x86_64.apk"
+                "notes":  "MySpace: Galeri AI pindah ke MyStorage; menu VPN baru (Cloudflare WARP WireGuard gratis tanpa akun dengan pilihan endpoint, server WireGuard sendiri via impor .conf, Tor via Orbot). Jadwal Sholat: tampilan dirapikan, play/stop suara adzan untuk tes, mode per waktu sholat (Mati / Suara saja / Getar saja / Suara + getar), notifikasi tes. Family Hub: perbaikan layout pohon (pasangan dan saudara kandung rapi) + tampilan Makro (graf interaktif) seperti web.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-x86_64.apk"
             }
 }
