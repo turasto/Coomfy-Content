@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T23:12:55Z",
+    "updatedAt":  "2026-12-19T23:32:06Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2151,
-                "versionName":  "1.32.0",
+                "versionCode":  2152,
+                "versionName":  "1.33.0",
                 "mandatory":  false,
-                "notes":  "MySpace: Galeri AI pindah ke MyStorage; menu VPN baru (Cloudflare WARP WireGuard gratis tanpa akun dengan pilihan endpoint, server WireGuard sendiri via impor .conf, Tor via Orbot). Jadwal Sholat: tampilan dirapikan, play/stop suara adzan untuk tes, mode per waktu sholat (Mati / Suara saja / Getar saja / Suara + getar), notifikasi tes. Family Hub: perbaikan layout pohon (pasangan dan saudara kandung rapi) + tampilan Makro (graf interaktif) seperti web.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.32.0/Coomfy-1.32.0-x86_64.apk"
+                "notes":  "Tor bawaan Coomfy tanpa aplikasi pihak ketiga: aktifkan Tor di menu VPN untuk mengalihkan trafik aplikasi lain lewat jaringan Tor (3 relay) memakai TorService + tun2socks. VPN Cloudflare WARP (WireGuard) gratis dengan pilihan endpoint, server WireGuard sendiri, dan Tor bawaan otomatis saling bergantian. Termasuk pembaruan 1.32.0: Galeri AI di MyStorage, perbaikan tampilan Jadwal Sholat + mode adzan per waktu + Play adzan, serta Family Hub dengan layout pohon rapi dan tampilan Makro.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-x86_64.apk"
             }
 }
