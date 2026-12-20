@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-20T13:25:14Z",
+    "updatedAt":  "2026-12-20T14:41:35Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2157,
-                "versionName":  "1.34.2",
+                "versionCode":  2158,
+                "versionName":  "1.34.3",
                 "mandatory":  false,
-                "notes":  "Oxie di Coomfy kini menyamakan pengaturannya dengan Oxie standalone: tidak wajib wake word, suara wanita, barge-in 50%, mic gain 0.7x, tampilan Aurora + emotion UI, gelembung teks nonaktif, TTS rate 1.05 / pitch 1.0, proactive window 50 menit, cloud TTS, STT \u0026 LLM sama; layanan Oxie Baca Layar (Accessibility) dikembalikan ke manifest.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.2/Coomfy-1.34.2-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.2/Coomfy-1.34.2-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.2/Coomfy-1.34.2-x86_64.apk"
+                "notes":  "Tampilan Oxie di Coomfy disamakan dengan Oxie standalone: tema Aurora gelap + aksen cyan (tidak lagi ditimpa palet tema Coomfy), tombol pengaturan rahasia transparan (5 ketukan + PIN) tanpa tombol gear/rekam cepat tambahan, serta seluruh pengaturan perilaku/suara (tanpa wajib wake word, suara wanita, barge-in 50%, mic gain 0.7x, TTS 1.05/1.0, Aurora/emotion UI, cloud TTS, STT/LLM) tersinkron dari standalone. Layanan Oxie Baca Layar dikembalikan.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-x86_64.apk"
             }
 }
