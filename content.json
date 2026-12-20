@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-20T00:25:43Z",
+    "updatedAt":  "2026-12-20T01:13:46Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2153,
-                "versionName":  "1.33.1",
+                "versionCode":  2155,
+                "versionName":  "1.34.0",
                 "mandatory":  false,
-                "notes":  "Perbaikan crash Tor bawaan Coomfy (NoSuchFieldError torConfiguration akibat R8/ProGuard): kelas JNI Tor, tor-android, TProxyService, dan WireGuard kini di-keep di build release. Tampilan menu VPN dirombak: tab VPN WireGuard | Tor, status lebih jelas, tanpa gradien ungu, daftar server lebih rapi, statistik turun/naik, dan dialog lisensi.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-x86_64.apk"
+                "notes":  "Tombol besar gaya SOS saat VPN/Tor terhubung (centang hijau + timer sesi) dan panel Lalu lintas real-time: total Masuk/Keluar, kecepatan per detik, grafik 30 detik, dan rata-rata sesi. Tab Pengaturan baru untuk VPN \u0026 Tor: auto-connect saat Coomfy dibuka (Nonaktif / VPN WireGuard / Tor), mulai Tor saat perangkat menyala (boot), pilih aplikasi split-tunneling untuk Tor maupun VPN WireGuard, cegah tangkapan layar (FLAG_SECURE), dan pintasan Setelan VPN Android. Perbaikan teks ganda server WARP.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-x86_64.apk"
             }
 }
