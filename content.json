@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-20T14:41:35Z",
+    "updatedAt":  "2026-12-20T23:30:14Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2158,
-                "versionName":  "1.34.3",
+                "versionCode":  2159,
+                "versionName":  "1.35.0",
                 "mandatory":  false,
-                "notes":  "Tampilan Oxie di Coomfy disamakan dengan Oxie standalone: tema Aurora gelap + aksen cyan (tidak lagi ditimpa palet tema Coomfy), tombol pengaturan rahasia transparan (5 ketukan + PIN) tanpa tombol gear/rekam cepat tambahan, serta seluruh pengaturan perilaku/suara (tanpa wajib wake word, suara wanita, barge-in 50%, mic gain 0.7x, TTS 1.05/1.0, Aurora/emotion UI, cloud TTS, STT/LLM) tersinkron dari standalone. Layanan Oxie Baca Layar dikembalikan.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.3/Coomfy-1.34.3-x86_64.apk"
+                "notes":  "Perbaikan feed: tombol Simpan/Lampirkan Polling dan Publish ke feed tidak lagi tertutup keyboard (tinggi sheet menyesuaikan keyboard); ukuran gambar postingan feed kini mengikuti orientasi asli foto (landscape/portrait) dan tidak terpotong (rasio alami dengan batas wajar, BoxFit contain).",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.0/Coomfy-1.35.0-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.0/Coomfy-1.35.0-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.0/Coomfy-1.35.0-x86_64.apk"
             }
 }
