@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-19T23:32:06Z",
+    "updatedAt":  "2026-12-20T00:25:43Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2152,
-                "versionName":  "1.33.0",
+                "versionCode":  2153,
+                "versionName":  "1.33.1",
                 "mandatory":  false,
-                "notes":  "Tor bawaan Coomfy tanpa aplikasi pihak ketiga: aktifkan Tor di menu VPN untuk mengalihkan trafik aplikasi lain lewat jaringan Tor (3 relay) memakai TorService + tun2socks. VPN Cloudflare WARP (WireGuard) gratis dengan pilihan endpoint, server WireGuard sendiri, dan Tor bawaan otomatis saling bergantian. Termasuk pembaruan 1.32.0: Galeri AI di MyStorage, perbaikan tampilan Jadwal Sholat + mode adzan per waktu + Play adzan, serta Family Hub dengan layout pohon rapi dan tampilan Makro.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.0/Coomfy-1.33.0-x86_64.apk"
+                "notes":  "Perbaikan crash Tor bawaan Coomfy (NoSuchFieldError torConfiguration akibat R8/ProGuard): kelas JNI Tor, tor-android, TProxyService, dan WireGuard kini di-keep di build release. Tampilan menu VPN dirombak: tab VPN WireGuard | Tor, status lebih jelas, tanpa gradien ungu, daftar server lebih rapi, statistik turun/naik, dan dialog lisensi.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.33.1/Coomfy-1.33.1-x86_64.apk"
             }
 }
