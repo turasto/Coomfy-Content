@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-20T01:13:46Z",
+    "updatedAt":  "2026-12-20T01:57:51Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2155,
-                "versionName":  "1.34.0",
+                "versionCode":  2156,
+                "versionName":  "1.34.1",
                 "mandatory":  false,
-                "notes":  "Tombol besar gaya SOS saat VPN/Tor terhubung (centang hijau + timer sesi) dan panel Lalu lintas real-time: total Masuk/Keluar, kecepatan per detik, grafik 30 detik, dan rata-rata sesi. Tab Pengaturan baru untuk VPN \u0026 Tor: auto-connect saat Coomfy dibuka (Nonaktif / VPN WireGuard / Tor), mulai Tor saat perangkat menyala (boot), pilih aplikasi split-tunneling untuk Tor maupun VPN WireGuard, cegah tangkapan layar (FLAG_SECURE), dan pintasan Setelan VPN Android. Perbaikan teks ganda server WARP.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.0/Coomfy-1.34.0-x86_64.apk"
+                "notes":  "Perbaikan Tor: menunggu VPN WireGuard benar-benar lepas sebelum Tor mulai, tombol besar dikunci saat Memulai Tor (tersedia tombol Batalkan terpisah), dan batas waktu bootstrap 150 detik. Tweaking kecepatan Tor: Mode cepat Tor (matikan Connection/Circuit Padding, MaxCircuitDirtiness 45 menit, bisa dimatikan di Pengaturan) serta tombol Ganti jalur Tor (NEWNYM) untuk mencari relay lebih cepat.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.1/Coomfy-1.34.1-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.1/Coomfy-1.34.1-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.34.1/Coomfy-1.34.1-x86_64.apk"
             }
 }
