@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-21T05:12:27Z",
+    "updatedAt": "2026-12-21T09:17:22Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2164,
-        "versionName": "1.35.5",
+        "versionCode": 2165,
+        "versionName": "1.35.6",
         "mandatory": false,
-        "notes": "Pembaruan komunitas: banner ganda di beranda komunitas diganti bento Pengumuman Komunitas (atau Tidak ada pengumuman) dengan penanda pengumuman baru di kartu komunitas, pilihan komunitas, dan bento. Halaman Events kini lengkap: detail acara, daftar peserta, ikuti/batalkan kegiatan gratis, serta buat/edit/hapus acara untuk pengelola (acara berbayar diarahkan ke web). Kelola Anggota diperluas: daftar semua anggota, setujui/tolak permintaan, ubah role, keluarkan anggota, dan buat/bagikan tautan undangan. Moderasi Room: akses publik/privat dengan persetujuan host, daftar permintaan bergabung, setujui/tolak, akhiri/buka kembali room, dan sinyal keluar peserta dari host.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-x86_64.apk"
+        "notes": "Perbaikan menu Anggota komunitas: owner/admin kini dapat mengubah role anggota langsung dari daftar Anggota dengan mengetuk badge role (Anggota, Admin, Bendahara, Seksi Kegiatan, Project Manager, Community Manager). Menu kelola role di layar Kelola Anggota juga diperjelas. Role Pemilik tetap tidak dapat diubah dari menu anggota.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-x86_64.apk"
     }
 }
