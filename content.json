@@ -1,15 +1,15 @@
 {
     "version":  2,
-    "updatedAt":  "2026-12-21T02:58:20Z",
+    "updatedAt":  "2026-12-21T04:07:14Z",
     "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi":  "https://nusaevent.nexolab.id/api",
     "app":  {
-                "versionCode":  2162,
-                "versionName":  "1.35.3",
+                "versionCode":  2163,
+                "versionName":  "1.35.4",
                 "mandatory":  false,
-                "notes":  "Komunitas RBAC (Opsi B, app-only): role \u0026 status membership dibaca dari server (owner/admin/community_manager/event_coordinator/treasurer/project_manager), tab mengikuti fitur aktif \u0026 role, tombol buat acara/kreator/paket fitur/room dibatasi pengelola, studio kreator mode baca untuk member, verifikasi membership ke server (tanpa bypass cache lokal), join onboarding lewat API, label role lengkap, badge Pemilik/Admin. Oxie Baca Layar (aksesibilitas/tangkap layar) dinonaktifkan di semua build.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.3/Coomfy-1.35.3-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.3/Coomfy-1.35.3-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.3/Coomfy-1.35.3-x86_64.apk"
+                "notes":  "Home lebih ringkas: kartu pengumuman dihapus dari beranda. Setiap kartu komunitas kini menampilkan angka jumlah pengumuman (ikon megafon). Saat kartu komunitas diketuk dan ada pengumuman, muncul pilihan Buka komunitas atau Lihat pengumuman dengan tampilan gaya WhatsApp status; komunitas tanpa pengumuman langsung terbuka.",
+                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-arm64-v8a.apk",
+                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-armeabi-v7a.apk",
+                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-x86_64.apk"
             }
 }
