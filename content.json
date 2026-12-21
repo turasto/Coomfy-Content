@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-21T09:17:22Z",
+    "updatedAt": "2026-12-21T10:26:39Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2165,
-        "versionName": "1.35.6",
+        "versionCode": 2166,
+        "versionName": "1.35.7",
         "mandatory": false,
-        "notes": "Perbaikan menu Anggota komunitas: owner/admin kini dapat mengubah role anggota langsung dari daftar Anggota dengan mengetuk badge role (Anggota, Admin, Bendahara, Seksi Kegiatan, Project Manager, Community Manager). Menu kelola role di layar Kelola Anggota juga diperjelas. Role Pemilik tetap tidak dapat diubah dari menu anggota.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.6/Coomfy-1.35.6-x86_64.apk"
+        "notes": "Tab YouTube komunitas kini terisi otomatis dari URL channel di Pengaturan Komunitas, mirip versi web: header channel, tombol Buka YouTube, daftar video terbaru, dan pemutar layar penuh native. Jika channel YouTube diatur, video terbaru juga tampil sebagai kartu di Beranda komunitas dengan tautan Lihat semua ke tab YouTube. Pengelola dapat membuka pengaturan channel langsung dari tab YouTube bila belum diisi.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.7/Coomfy-1.35.7-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.7/Coomfy-1.35.7-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.7/Coomfy-1.35.7-x86_64.apk"
     }
 }
