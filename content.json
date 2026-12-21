@@ -1,15 +1,15 @@
 {
-    "version":  2,
-    "updatedAt":  "2026-12-21T04:07:14Z",
-    "catalogUrl":  "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
-    "eventsApi":  "https://nusaevent.nexolab.id/api",
-    "app":  {
-                "versionCode":  2163,
-                "versionName":  "1.35.4",
-                "mandatory":  false,
-                "notes":  "Home lebih ringkas: kartu pengumuman dihapus dari beranda. Setiap kartu komunitas kini menampilkan angka jumlah pengumuman (ikon megafon). Saat kartu komunitas diketuk dan ada pengumuman, muncul pilihan Buka komunitas atau Lihat pengumuman dengan tampilan gaya WhatsApp status; komunitas tanpa pengumuman langsung terbuka.",
-                "apkUrlArm64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-arm64-v8a.apk",
-                "apkUrlArmv7":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-armeabi-v7a.apk",
-                "apkUrlX64":  "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.4/Coomfy-1.35.4-x86_64.apk"
-            }
+    "version": 2,
+    "updatedAt": "2026-12-21T05:12:27Z",
+    "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
+    "eventsApi": "https://nusaevent.nexolab.id/api",
+    "app": {
+        "versionCode": 2164,
+        "versionName": "1.35.5",
+        "mandatory": false,
+        "notes": "Pembaruan komunitas: banner ganda di beranda komunitas diganti bento Pengumuman Komunitas (atau Tidak ada pengumuman) dengan penanda pengumuman baru di kartu komunitas, pilihan komunitas, dan bento. Halaman Events kini lengkap: detail acara, daftar peserta, ikuti/batalkan kegiatan gratis, serta buat/edit/hapus acara untuk pengelola (acara berbayar diarahkan ke web). Kelola Anggota diperluas: daftar semua anggota, setujui/tolak permintaan, ubah role, keluarkan anggota, dan buat/bagikan tautan undangan. Moderasi Room: akses publik/privat dengan persetujuan host, daftar permintaan bergabung, setujui/tolak, akhiri/buka kembali room, dan sinyal keluar peserta dari host.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.5/Coomfy-1.35.5-x86_64.apk"
+    }
 }
