@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-22T01:26:41Z",
+    "updatedAt": "2026-12-22T03:03:12Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2171,
-        "versionName": "1.36.1",
+        "versionCode": 2172,
+        "versionName": "1.36.2",
         "mandatory": false,
-        "notes": "Talkie: pengaturan baru Jenis speaker - pilih Speaker besar (default) atau Speaker kecil (earpiece). Pilihan tetap berlaku saat kembali ke menu utama Coomfy, jadi suara tidak otomatis pindah ke speaker kecil. Perbaikan 1.36.0 tetap ada: Checklist, 10 adzan, RAPAT 3 detik, MyNotes komunitas, Clock, OXIE, onboarding theme/TOR/Drive, MyFinancial Cashflow, dan swipe hari di Tasks.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-x86_64.apk"
+        "notes": "Perbaikan performa halaman komunitas dan chat komunitas: cache pesan komunitas kini memakai kunci stabil (parameter _ts tidak lagi membuat entri cache baru setiap polling), detail komunitas dan status keanggotaan diambil paralel serta tidak diulang, dan chat komunitas tidak lagi dimuat/di-poll saat halaman komunitas dibuka di tab Beranda. Tab Chat menampilkan pesan cache lebih dulu lalu menyegarkan dari server. Perbaikan Talkie 1.36.1 tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-x86_64.apk"
     }
 }
