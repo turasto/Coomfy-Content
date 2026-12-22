@@ -1,15 +1,15 @@
-{
+﻿{
     "version": 2,
-    "updatedAt": "2026-12-21T23:47:03Z",
+    "updatedAt": "2026-12-22T00:57:51Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2168,
-        "versionName": "1.35.9",
+        "versionCode": 2170,
+        "versionName": "1.36.0",
         "mandatory": false,
-        "notes": "Tema baru Clock hadir menyeluruh di seluruh aplikasi: palet ivory-espresso dengan aksen kuningan/amber, heading monospace, ikon navigasi jam, wallpaper dial jam, serta kartu dan tombol yang senada di semua layar. Khusus tema Clock, menu Tugas (Agenda) menampilkan Roller Jam: jam saat ini di-highlight, agenda per jam tampil fokus, roller dapat digeser ke jam sebelumnya/berikutnya dengan bunyi tik dan getaran, tombol tambah agenda pada jam terpilih, serta swipe hari tetap aktif.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.9/Coomfy-1.35.9-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.9/Coomfy-1.35.9-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.35.9/Coomfy-1.35.9-x86_64.apk"
+        "notes": "Checklist: grup bisa dilipat, hapus item/grup, dan riwayat selesai. Adzan: 10 suara per waktu sholat. Rekam RAPAT: tombol lebih ke tengah, transkrip tiap 3 detik, dukung campuran Indonesia+English. Catatan bisa dibagikan ke feed komunitas. Clock: agenda multi-jam tampil di tiap jam. MyFinancial: tab Cashflow berisi total saldo. OXIE: nama pengirim jelas & token MCP dipakai ulang. Onboarding: pilih theme dengan preview, opsi TOR otomatis khusus Coomfy, dan hubungkan Google Drive (bisa dilewati).",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-x86_64.apk"
     }
 }
