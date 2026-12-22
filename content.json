@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-22T04:48:16Z",
+    "updatedAt": "2026-12-22T07:15:01Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2174,
-        "versionName": "1.36.4",
+        "versionCode": 2175,
+        "versionName": "1.36.5",
         "mandatory": false,
-        "notes": "Perbaikan UX swipe: di halaman Chat dan Keuangan, header, search, tombol QR, dan tab tetap diam; hanya konten di bawah tab yang bergeser saat swipe. Swipe Chat (Semua/Personal/Komunitas/Permintaan), Keuangan (Overview/Bills/Transaction/Shop), dan MyFinancial (Analytics/Cashflow/Asset/Kewajiban) tetap berfungsi. Perbaikan 1.36.3 dan sebelumnya tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.4/Coomfy-1.36.4-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.4/Coomfy-1.36.4-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.4/Coomfy-1.36.4-x86_64.apk"
+        "notes": "Fitur baru di Profil > Konektor: tombol Hubungkan ulang untuk masing-masing Google Calendar, Google Drive, dan Gmail agar token/izin Google yang kedaluwarsa atau hilang bisa diperbarui tanpa mengganggu fitur lain. Google Drive juga bisa dihubungkan ulang dari Pengaturan Penyimpanan. Perbaikan YouTube komunitas: video tetap dimuat lewat fallback RSS publik bila proxy backend gagal/kosong, provider YouTube kembali di-refresh otomatis saat dibuka, dan kartu Video YouTube di Beranda komunitas tetap tampil dengan tombol Buka channel. Perbaikan 1.36.4 dan sebelumnya tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.5/Coomfy-1.36.5-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.5/Coomfy-1.36.5-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.5/Coomfy-1.36.5-x86_64.apk"
     }
 }
