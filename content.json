@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-22T03:03:12Z",
+    "updatedAt": "2026-12-22T04:01:36Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2172,
-        "versionName": "1.36.2",
+        "versionCode": 2173,
+        "versionName": "1.36.3",
         "mandatory": false,
-        "notes": "Perbaikan performa halaman komunitas dan chat komunitas: cache pesan komunitas kini memakai kunci stabil (parameter _ts tidak lagi membuat entri cache baru setiap polling), detail komunitas dan status keanggotaan diambil paralel serta tidak diulang, dan chat komunitas tidak lagi dimuat/di-poll saat halaman komunitas dibuka di tab Beranda. Tab Chat menampilkan pesan cache lebih dulu lalu menyegarkan dari server. Perbaikan Talkie 1.36.1 tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.2/Coomfy-1.36.2-x86_64.apk"
+        "notes": "Fitur baru: geser (swipe) untuk berpindah sub-menu di Chat (Semua, Personal, Komunitas, Permintaan), menu Keuangan (Overview, Bills, Transaction, Shop), dan MyFinancial (Analytics, Cashflow, Asset, Kewajiban). Tap tab tetap berfungsi dan posisi scroll tiap tab dipertahankan. Perbaikan performa komunitas 1.36.2 dan Talkie 1.36.1 tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.3/Coomfy-1.36.3-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.3/Coomfy-1.36.3-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.3/Coomfy-1.36.3-x86_64.apk"
     }
 }
