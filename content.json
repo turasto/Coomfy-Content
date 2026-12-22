@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-22T08:22:46Z",
+    "updatedAt": "2026-12-22T10:52:10Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2176,
-        "versionName": "1.36.6",
+        "versionCode": 2177,
+        "versionName": "1.36.7",
         "mandatory": false,
-        "notes": "Perbaikan Google Drive reconnect: sebelum memilih akun Google, otorisasi Google sebelumnya dicabut dulu sehingga server menerima refresh token/offline access baru (bukan hanya access token sementara), dan email akun Google yang dipilih ditampilkan setelah berhasil dihubungkan. Ini mengatasi upload MyStorage ke Google Drive yang gagal setelah token Google kedaluwarsa. Perbaikan 1.36.5 dan sebelumnya tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.6/Coomfy-1.36.6-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.6/Coomfy-1.36.6-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.6/Coomfy-1.36.6-x86_64.apk"
+        "notes": "OXIE: pengaturan dipindah ke Pengaturan > OXIE Voice tanpa kode rahasia; menu AI Asisten dihapus. API key LLM & URL MCP permanen mengikuti backend. OXIE tetap mendengar saat PiP YouTube. Chat: preview foto mengikuti rasio asli, caption emoji rusak diperbaiki, avatar permintaan teman/komunitas membuka ProfileMe. Cover Flow komunitas lebih ke bawah dan logo komunitas tampil di atas banner. Perbaikan 1.36.6 tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.7/Coomfy-1.36.7-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.7/Coomfy-1.36.7-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.7/Coomfy-1.36.7-x86_64.apk"
     }
 }
