@@ -1,15 +1,15 @@
-﻿{
+{
     "version": 2,
-    "updatedAt": "2026-12-22T00:57:51Z",
+    "updatedAt": "2026-12-22T01:04:16Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2170,
-        "versionName": "1.36.0",
+        "versionCode": 2172,
+        "versionName": "1.36.1",
         "mandatory": false,
-        "notes": "Checklist: grup bisa dilipat, hapus item/grup, dan riwayat selesai. Adzan: 10 suara per waktu sholat. Rekam RAPAT: tombol lebih ke tengah, transkrip tiap 3 detik, dukung campuran Indonesia+English. Catatan bisa dibagikan ke feed komunitas. Clock: agenda multi-jam tampil di tiap jam. MyFinancial: tab Cashflow berisi total saldo. OXIE: nama pengirim jelas & token MCP dipakai ulang. Onboarding: pilih theme dengan preview, opsi TOR otomatis khusus Coomfy, dan hubungkan Google Drive (bisa dilewati).",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.0/Coomfy-1.36.0-x86_64.apk"
+        "notes": "Talkie: pengaturan baru Jenis speaker - pilih Speaker besar (default) atau Speaker kecil (earpiece). Pilihan tetap berlaku saat kembali ke menu utama Coomfy, jadi suara tidak otomatis pindah ke speaker kecil. Perbaikan 1.36.0 tetap ada: Checklist, 10 adzan, RAPAT 3 detik, MyNotes komunitas, Clock, OXIE, onboarding theme/TOR/Drive, MyFinancial Cashflow, dan swipe hari di Tasks.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.1/Coomfy-1.36.1-x86_64.apk"
     }
 }
