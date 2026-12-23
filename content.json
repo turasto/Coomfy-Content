@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-23T09:42:14Z",
+    "updatedAt": "2026-12-23T14:23:48Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2178,
-        "versionName": "1.36.8",
+        "versionCode": 2179,
+        "versionName": "1.36.9",
         "mandatory": false,
-        "notes": "Data terakhir kini langsung tampil saat aplikasi dibuka sambil data baru dimuat di latar belakang, jadi layar tidak kosong. Aplikasi tetap aktif di latar belakang seperti aplikasi pesan (dengan notifikasi Coomfy aktif) sampai dihentikan; engine dan data terakhir dipertahankan sehingga buka ulang terasa instan. Feed Home memprioritaskan postingan personal teman yang sudah terhubung, dan Lihat semua membuka halaman feed penuh. Perbaikan 1.36.7 tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.8/Coomfy-1.36.8-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.8/Coomfy-1.36.8-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.8/Coomfy-1.36.8-x86_64.apk"
+        "notes": "Chat kini realtime: pesan baru langsung masuk tanpa menunggu polling, termasuk saat kembali dari background. Feed: tombol kirim polling lebih jelas, polling bisa langsung dikirim ke Feed, dan halaman Lihat semua kini punya tombol buat posting/polling. Perbaikan data lama tampil dulu, layanan latar belakang, dan prioritas postingan teman tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.9/Coomfy-1.36.9-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.9/Coomfy-1.36.9-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.9/Coomfy-1.36.9-x86_64.apk"
     }
 }
