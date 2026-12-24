@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T08:00:00Z",
+    "updatedAt": "2026-12-24T09:30:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2182,
-        "versionName": "1.36.12",
+        "versionCode": 2183,
+        "versionName": "1.36.13",
         "mandatory": false,
-        "notes": "MyForm di MyNotes kini mendukung tipe pertanyaan ala Google Form: Jawaban singkat, Paragraf, Pilihan ganda, Kotak centang, dan Dropdown, lengkap dengan opsi Wajib diisi. Form dengan pertanyaan isian bebas bisa dibuat dan diisi langsung dari MyNotes. Fitur 1.36.11 seperti cache dan aksi MyStorage, Family Hub Makro 3D, halaman VPN baru, dan swipe tab tetap tersedia.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.12/Coomfy-1.36.12-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.12/Coomfy-1.36.12-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.12/Coomfy-1.36.12-x86_64.apk"
+        "notes": "Perbaikan pemutaran video feed: video unggahan kini diunduh dengan cache lokal dan progres yang jelas, sehingga tidak lagi gagal 'Video tidak dapat diputar' atau diam tanpa respons di feed maupun fullscreen, termasuk story video. Fitur 1.36.12 seperti tipe pertanyaan MyForm (Jawaban singkat, Paragraf, Kotak centang, Dropdown), cache MyStorage, Family Hub Makro 3D, dan swipe tab tetap tersedia.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.13/Coomfy-1.36.13-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.13/Coomfy-1.36.13-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.13/Coomfy-1.36.13-x86_64.apk"
     }
 }
