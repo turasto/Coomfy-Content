@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T18:30:00Z",
+    "updatedAt": "2026-12-25T06:00:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2191,
-        "versionName": "1.36.21",
+        "versionCode": 2192,
+        "versionName": "1.36.22",
         "mandatory": false,
-        "notes": "Baru: Notifikasi pengumuman di menu Komunitas - ikon speaker dengan jumlah pengumuman; buka daftar pengumuman tiap komunitas, lalu lihat pengumuman atau buka komunitasnya. Tombol cari di Home sekarang mencari kata di feed dan pengguna (bukan komunitas); hasil feed bisa dibuka detailnya dan pengguna bisa dibuka profilnya.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.21/Coomfy-1.36.21-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.21/Coomfy-1.36.21-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.21/Coomfy-1.36.21-x86_64.apk"
+        "notes": "Perbaikan tampilan: Header chat personal kini hanya avatar dan menu titik tiga di kanan (tanpa nama, status, dan tombol Info). Detail event dari kartu Events di komunitas kini konsisten memakai tampilan detail event yang sama seperti di menu Komunitas bagian Acara.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-x86_64.apk"
     }
 }
