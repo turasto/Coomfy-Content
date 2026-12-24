@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T13:10:00Z",
+    "updatedAt": "2026-12-24T15:20:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2187,
-        "versionName": "1.36.17",
+        "versionCode": 2188,
+        "versionName": "1.36.18",
         "mandatory": false,
-        "notes": "Perbaikan chat: voice note dari orang lain kini bisa diputar (sebelumnya file audio gagal diunduh karena alamat /uploads salah), dan tombol putar bisa dicoba lagi jika gagal. Animasi saat keyboard muncul di chat dibuat lebih mulus dan tidak terpatah-patah, termasuk chat komunitas. Filter event lampau dari 1.36.16 tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.17/Coomfy-1.36.17-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.17/Coomfy-1.36.17-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.17/Coomfy-1.36.17-x86_64.apk"
+        "notes": "Perbaikan chat: gerakan layar saat keyboard naik kini lebih halus dan tidak tersendat (animasi 60fps memakai tinggi keyboard tersimpan). Chat komunitas lebih cepat dibuka: pesan cache langsung tampil sambil memuat data terbaru, permintaan tidak tumpang tindih, dan buka chat dari daftar tidak menunggu pengecekan komunitas. Perbaikan voice note dan hapus chat 1.36.17 tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-x86_64.apk"
     }
 }
