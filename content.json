@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T15:20:00Z",
+    "updatedAt": "2026-12-24T16:40:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2188,
-        "versionName": "1.36.18",
+        "versionCode": 2189,
+        "versionName": "1.36.19",
         "mandatory": false,
-        "notes": "Perbaikan chat: gerakan layar saat keyboard naik kini lebih halus dan tidak tersendat (animasi 60fps memakai tinggi keyboard tersimpan). Chat komunitas lebih cepat dibuka: pesan cache langsung tampil sambil memuat data terbaru, permintaan tidak tumpang tindih, dan buka chat dari daftar tidak menunggu pengecekan komunitas. Perbaikan voice note dan hapus chat 1.36.17 tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.18/Coomfy-1.36.18-x86_64.apk"
+        "notes": "Fitur baru: menu Pengaturan > Preferensi > Layout dengan 3 template yang bisa dikombinasikan dengan tema apa pun. Complete = tampilan lengkap seperti sekarang. Simplicity = Home tanpa avatar cerita dan kartu komunitas, langsung menu bento 4 lalu feed. Avatar = Home hanya avatar cerita dan feed, tanpa menu bento dan komunitas. Pilihan layout tersimpan.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-x86_64.apk"
     }
 }
