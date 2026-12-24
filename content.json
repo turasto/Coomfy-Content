@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T11:30:00Z",
+    "updatedAt": "2026-12-24T12:15:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2185,
-        "versionName": "1.36.15",
+        "versionCode": 2186,
+        "versionName": "1.36.16",
         "mandatory": false,
-        "notes": "Perbaikan & fitur chat: swipe untuk membalas kini lebih pendek dan membal seperti X/WhatsApp, tidak perlu geser jauh. Ditambah opsi Hapus semua pesan di dalam chat, hapus percakapan lewat tekan lama di daftar chat, dan menu Hapus semua chat. Penghapusan berlaku di perangkat ini; pesan di web/perangkat lain tetap aman. Fitur 1.36.14 dan sebelumnya tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.15/Coomfy-1.36.15-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.15/Coomfy-1.36.15-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.15/Coomfy-1.36.15-x86_64.apk"
+        "notes": "Banner Agenda di Beranda kini hanya menampilkan event yang belum lewat dan diurutkan dari yang terdekat. Event uji lama seperti \"Testing\" tidak muncul lagi saat membuka aplikasi, sementara menu Acara di Komunitas tetap berfungsi seperti biasa. Fitur 1.36.15 (swipe reply pendek dan hapus chat) tetap ada.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.16/Coomfy-1.36.16-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.16/Coomfy-1.36.16-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.16/Coomfy-1.36.16-x86_64.apk"
     }
 }
