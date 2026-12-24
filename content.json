@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-24T16:40:00Z",
+    "updatedAt": "2026-12-24T17:10:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2189,
-        "versionName": "1.36.19",
+        "versionCode": 2190,
+        "versionName": "1.36.20",
         "mandatory": false,
-        "notes": "Fitur baru: menu Pengaturan > Preferensi > Layout dengan 3 template yang bisa dikombinasikan dengan tema apa pun. Complete = tampilan lengkap seperti sekarang. Simplicity = Home tanpa avatar cerita dan kartu komunitas, langsung menu bento 4 lalu feed. Avatar = Home hanya avatar cerita dan feed, tanpa menu bento dan komunitas. Pilihan layout tersimpan.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.19/Coomfy-1.36.19-x86_64.apk"
+        "notes": "Fitur baru: Pengaturan > Preferensi > Layout dengan 3 template (default Complete) yang bisa dikombinasikan dengan tema apa pun: Complete = tampilan lengkap; Simplicity = Home tanpa avatar cerita dan kartu komunitas, langsung bento 4 lalu feed; Avatar = Home hanya avatar cerita dan feed. Perbaikan: kartu Cover Flow di halaman Komunitas dibuat 50% lebih tinggi agar ruang kosong berkurang.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.20/Coomfy-1.36.20-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.20/Coomfy-1.36.20-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.20/Coomfy-1.36.20-x86_64.apk"
     }
 }
