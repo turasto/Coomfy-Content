@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-23T23:55:30Z",
+    "updatedAt": "2026-12-24T07:30:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2180,
-        "versionName": "1.36.10",
+        "versionCode": 2181,
+        "versionName": "1.36.11",
         "mandatory": false,
-        "notes": "Perbaikan tombol Kirim Polling yang sebelumnya tidak terlihat sekarang tampil dan polling bisa langsung dikirim ke Feed. Gambar di detail feed kini tidak terdistorsi dan mempertahankan rasio aslinya, serta postingan dengan lebih dari satu gambar tampil sebagai carousel yang bisa digeser. Perbaikan realtime chat, data lama tampil dulu, layanan latar belakang, dan prioritas postingan teman tetap ada.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.10/Coomfy-1.36.10-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.10/Coomfy-1.36.10-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.10/Coomfy-1.36.10-x86_64.apk"
+        "notes": "Terbaru 1.36.11: MyStorage kini lebih cepat dengan cache daftar & thumbnail yang tetap diperbarui otomatis, plus Simpan ke HP serta bagikan berkas ke aplikasi lain, chat, dan feed. Family Hub Makro lebih hidup dengan efek 3D. VPN dirapikan dengan server gratis dropdown dan info Tor tersendiri. Swipe tab kini tersedia di VPN, Family Hub, MyStorage, MyNotes, Komunitas, Profil, chat komunitas, dan pilih chat.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.11/Coomfy-1.36.11-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.11/Coomfy-1.36.11-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.11/Coomfy-1.36.11-x86_64.apk"
     }
 }
