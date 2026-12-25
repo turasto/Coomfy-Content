@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T17:15:30Z",
+    "updatedAt": "2026-12-25T17:24:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2206,
-        "versionName": "1.36.36",
+        "versionCode": 2207,
+        "versionName": "1.36.37",
         "mandatory": false,
-        "notes": "Coomfy Companion — tampilkan Coomfy di komputer lewat browser dengan layout desktop landscape (bukan mirror portrait HP): buka Beranda, Coomfy Office (Word/Excel/PowerPoint/PDF + slideshow), Agenda & Tasks, dan Feed Komunitas. Cukup Wi-Fi yang sama, tanpa internet & tanpa install; buka menu Tampilkan di Komputer di MySpace/Pengaturan, ketuk Mulai, lalu masukkan alamat + PIN 6 digit di browser komputer.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-x86_64.apk"
+        "notes": "Coomfy Companion — edit & input dari komputer: edit dokumen Word .docx langsung di browser lalu simpan ke HP, edit sel & formula spreadsheet .xlsx/.xlsm lewat formula bar, tulis/edit/hapus catatan MyNotes, tambah & tuntaskan tugas, dan kirim postingan ke Feed. Ada saklar \"Izinkan edit & input dari komputer\" di menu Tampilkan di Komputer; saat dimatikan komputer kembali read-only. Semua perubahan tersimpan di HP + folder Coomfy.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.37/Coomfy-1.36.37-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.37/Coomfy-1.36.37-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.37/Coomfy-1.36.37-x86_64.apk"
     }
 }
