@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T07:15:30Z",
+    "updatedAt": "2026-12-25T07:58:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2197,
-        "versionName": "1.36.27",
+        "versionCode": 2198,
+        "versionName": "1.36.28",
         "mandatory": false,
-        "notes": "Hadir ESign di MySpace: tanda tangan digital untuk PDF, Word, dan gambar memakai spesimen tanda tangan. Kunci ECDSA P-256 tersimpan aman di Android Keystore, metadata SHA-256 ditandatangani secara kriptografis dan tertanam di PDF bersama halaman sertifikat + QR. Fitur Periksa keaslian memverifikasi ulang dokumen serta mengenali kunci dan spesimen perangkat. Semua diproses lokal.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-x86_64.apk"
+        "notes": "MySpace makin lengkap: Scanner dokumen dengan OCR (simpan PDF/JPG/TXT ke MyEditor dan lanjut ke ESign), MyVault brankas terenkripsi AES-256-GCM + App Lock biometrik/PIN, sinkron tugas dan agenda ke kalender HP plus widget Coomfy di layar utama, serta Backup terenkripsi portabel AES-256-GCM + PBKDF2 untuk dipulihkan lintas perangkat. Semua diproses lokal.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-x86_64.apk"
     }
 }
