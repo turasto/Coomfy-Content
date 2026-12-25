@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T08:57:00Z",
+    "updatedAt": "2026-12-25T15:32:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2200,
-        "versionName": "1.36.30",
+        "versionCode": 2201,
+        "versionName": "1.36.31",
         "mandatory": false,
-        "notes": "MySpace makin super: MyFile (Super File Manager: jelajah folder penyimpanan via SAF, buat folder, salin, ganti nama, hapus, info penyimpanan), QR/Barcode Scanner, MyMusic & MyMovie (pemutar musik dan video dari lokal maupun MyStorage), serta MyAuth (authenticator TOTP 2FA terenkripsi Android Keystore, tambah lewat scan QR otpauth atau input manual). Semua di MySpace.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-x86_64.apk"
+        "notes": "Baru: MyGallery (galeri lokal dengan AI pengenal wajah, dikelompokkan per orang dan bisa dicari berdasarkan wajah), MyEditor jadi QuickOffice (editor XLSX dengan ekspor CSV/PDF/TXT + viewer PPTX), folder bersama Coomfy/MyEditor, Coomfy/MyGallery, Coomfy/MyMusic, Coomfy/MyMovie di penyimpanan HP dengan pengaturan di Pengaturan > Folder Coomfy, dan Shortcut Bento kini tetap 4 kartu dengan ukuran sama — hanya shortcut dan ikonnya yang bisa diganti per slot.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.31/Coomfy-1.36.31-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.31/Coomfy-1.36.31-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.31/Coomfy-1.36.31-x86_64.apk"
     }
 }
