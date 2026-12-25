@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T08:41:00Z",
+    "updatedAt": "2026-12-25T08:57:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2199,
-        "versionName": "1.36.29",
+        "versionCode": 2200,
+        "versionName": "1.36.30",
         "mandatory": false,
-        "notes": "Baru: Shortcut Bento kustom di Home! Buka Pengaturan > Shortcut Bento untuk memilih menu MySpace (MyNotes, MyEditor, ESign, Scanner, MyVault, Kalender, Backup, MyStorage, MyFinancial, Family Hub, Religi, VPN, Cuaca), mengurutkan ulang, dan memilih ukuran 1x1 atau 2x1. Aktifkan untuk mengganti 4 kartu bento bawaan di Home pada layout Complete/Simplicity. Pengaturan tersimpan otomatis di perangkat.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-x86_64.apk"
+        "notes": "MySpace makin super: MyFile (Super File Manager: jelajah folder penyimpanan via SAF, buat folder, salin, ganti nama, hapus, info penyimpanan), QR/Barcode Scanner, MyMusic & MyMovie (pemutar musik dan video dari lokal maupun MyStorage), serta MyAuth (authenticator TOTP 2FA terenkripsi Android Keystore, tambah lewat scan QR otpauth atau input manual). Semua di MySpace.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.30/Coomfy-1.36.30-x86_64.apk"
     }
 }
