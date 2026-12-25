@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T17:34:00Z",
+    "updatedAt": "2026-12-25T17:55:16Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2208,
-        "versionName": "1.36.38",
+        "versionCode": 2209,
+        "versionName": "1.36.39",
         "mandatory": false,
-        "notes": "Coomfy Wrapped (IDEA-003) — recap bulanan & tahunan dari data lokal HP: keuangan, tugas selesai, meeting, checklist, event & komunitas, postingan feed, dokumen Coomfy Office, dan bacaan terakhir. Tampil sebagai poster cerita 9:16 dengan tema Campur/Emerald/Navy/Sunset/Violet, opsi sembunyikan nominal Rp, simpan ke Pictures/Coomfy/MyGallery, bagikan, atau kirim langsung ke Feed komunitas. Ada di MySpace, Pengaturan, dan katalog Shortcut Bento.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.38/Coomfy-1.36.38-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.38/Coomfy-1.36.38-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.38/Coomfy-1.36.38-x86_64.apk"
+        "notes": "Coomfy Companion (IDEA-064): koneksi HTTPS/TLS + alamat Wi-Fi saja; Agenda filter tanggal, detail & Buka Meeting Online; Feed like & komentar; Chat pribadi; Notifikasi aplikasi di web; Pengaturan HP dari web; drag & drop file dari komputer ke folder Coomfy HP + MyStorage. Edit Coomfy Office diperbaiki (docx/txt/html/md/xlsx/csv/tsv). Ada opsi Phase 2 Companion & halaman Riwayat Pembaruan di Tentang & pembaruan.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-x86_64.apk"
     }
 }
