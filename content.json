@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T17:55:16Z",
+    "updatedAt": "2026-12-25T18:36:06Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2209,
-        "versionName": "1.36.39",
+        "versionCode": 2210,
+        "versionName": "1.36.40",
         "mandatory": false,
-        "notes": "Coomfy Companion (IDEA-064): koneksi HTTPS/TLS + alamat Wi-Fi saja; Agenda filter tanggal, detail & Buka Meeting Online; Feed like & komentar; Chat pribadi; Notifikasi aplikasi di web; Pengaturan HP dari web; drag & drop file dari komputer ke folder Coomfy HP + MyStorage. Edit Coomfy Office diperbaiki (docx/txt/html/md/xlsx/csv/tsv). Ada opsi Phase 2 Companion & halaman Riwayat Pembaruan di Tentang & pembaruan.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.39/Coomfy-1.36.39-x86_64.apk"
+        "notes": "Companion dikunci ke HTTPS/TLS: tidak ada fallback ke HTTP atau WebSocket ws://; halaman/bookmark http:// lama langsung diarahkan ke https://. Badge \"HTTPS • TLS\" tampil di bilah atas web Companion, server memakai Strict-Transport-Security, dan panduan di HP menjelaskan cara menghapus bookmark/PWA http:// lama lalu memakai alamat https://. Pastikan versi di Tentang & pembaruan sudah 1.36.40.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.40/Coomfy-1.36.40-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.40/Coomfy-1.36.40-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.40/Coomfy-1.36.40-x86_64.apk"
     }
 }
