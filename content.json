@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T10:00:00Z",
+    "updatedAt": "2026-12-25T11:30:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2194,
-        "versionName": "1.36.24",
+        "versionCode": 2195,
+        "versionName": "1.36.25",
         "mandatory": false,
-        "notes": "Fitur baru: Layout > Custom dengan file design.fy. Saat Download design.fy bisa pilih design yang sedang aktif saja atau master (semua tema, 3 layout, 30 kombinasi, rentang skala). Edit file lalu upload kembali untuk menjadi design aktif. Mencakup warna tiap bagian, ukuran bento, radius kotak, ukuran pesan, jarak teks, font, dan padding.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-x86_64.apk"
+        "notes": "Perbaikan download design.fy: tombol Download design.fy kini membuka dialog simpan file Android (pilih lokasi, misalnya Download), sehingga file design.fy atau design-master.fy benar-benar tersimpan dan mudah ditemukan. Isi file tetap sama.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-x86_64.apk"
     }
 }
