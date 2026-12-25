@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T06:00:00Z",
+    "updatedAt": "2026-12-25T08:00:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2192,
-        "versionName": "1.36.22",
+        "versionCode": 2193,
+        "versionName": "1.36.23",
         "mandatory": false,
-        "notes": "Perbaikan tampilan: Header chat personal kini hanya avatar dan menu titik tiga di kanan (tanpa nama, status, dan tombol Info). Detail event dari kartu Events di komunitas kini konsisten memakai tampilan detail event yang sama seperti di menu Komunitas bagian Acara.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.22/Coomfy-1.36.22-x86_64.apk"
+        "notes": "Optimasi Tugas: kalender kini memakai cache lokal yang lebih besar dan lebih ringkas, sehingga daftar tugas dapat tampil lebih cepat saat tab Tugas dibuka lalu diperbarui di background. Request kalender tidak dobel, dan tampilan Tugas hanya rebuild saat data tugas berubah agar lebih responsif.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.23/Coomfy-1.36.23-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.23/Coomfy-1.36.23-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.23/Coomfy-1.36.23-x86_64.apk"
     }
 }
