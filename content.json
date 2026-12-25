@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T16:02:00Z",
+    "updatedAt": "2026-12-25T16:46:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2203,
-        "versionName": "1.36.33",
+        "versionCode": 2204,
+        "versionName": "1.36.34",
         "mandatory": false,
-        "notes": "Baru: Talkie Offline (IDEA-009) — push-to-talk tanpa internet lewat Wi-Fi/hotspot yang sama: PTT suara realtime + channel teks terenkripsi AES-256-GCM, kode sesi 8 karakter atau scan QR, daftar perangkat terdekat, indikator pembicara, tombol hardware PTT, dan tetap aktif di latar belakang. Ada di MySpace > Talkie Offline dan Pengaturan Talkie. Tanpa server, tanpa kuota.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.33/Coomfy-1.36.33-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.33/Coomfy-1.36.33-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.33/Coomfy-1.36.33-x86_64.apk"
+        "notes": "Baru: Magic Scan Actions di Scanner & OCR — struk otomatis dikenali dan bisa langsung dicatat ke MyFinancial, undangan jadi agenda, KTP/KK/NPWP/BPJS/SIM/Paspor tersimpan terenkripsi di MyVault, serta sensor otomatis NIK/KK/NPWP/telepon/email dengan kotak hitam pada salinan scan. Plus PDF Toolkit: gabung, ambil/pisah halaman, urutkan, watermark, dan kompres PDF. Semua diproses lokal di HP.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-x86_64.apk"
     }
 }
