@@ -7,7 +7,7 @@
         "versionCode": 2194,
         "versionName": "1.36.24",
         "mandatory": false,
-        "notes": "Fitur baru: Layout > Custom dengan file design.fy. Di Pengaturan > Preferensi > Layout pilih Custom, download master design (berisi layout, tema, warna tiap bagian, ukuran bento, radius kotak, ukuran pesan, jarak teks, font, dan padding), edit file lalu upload kembali untuk menjadi design aktif.",
+        "notes": "Fitur baru: Layout > Custom dengan file design.fy. Saat Download design.fy bisa pilih design yang sedang aktif saja atau master (semua tema, 3 layout, 30 kombinasi, rentang skala). Edit file lalu upload kembali untuk menjadi design aktif. Mencakup warna tiap bagian, ukuran bento, radius kotak, ukuran pesan, jarak teks, font, dan padding.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.24/Coomfy-1.36.24-x86_64.apk"
