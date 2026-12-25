@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T11:30:00Z",
+    "updatedAt": "2026-12-25T06:16:38Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2195,
-        "versionName": "1.36.25",
+        "versionCode": 2196,
+        "versionName": "1.36.26",
         "mandatory": false,
-        "notes": "Perbaikan download design.fy: tombol Download design.fy kini membuka dialog simpan file Android (pilih lokasi, misalnya Download), sehingga file design.fy atau design-master.fy benar-benar tersimpan dan mudah ditemukan. Isi file tetap sama.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.25/Coomfy-1.36.25-x86_64.apk"
+        "notes": "Hadir MyEditor di MySpace: word processor open-source untuk membuat dan mengedit .docx, .doc, .txt, serta design.fy (validasi JSON dan terapkan design langsung). Konversi dokumen ke/dari PDF, Word, TXT, dan JPG: PDF ke Word/TXT/JPG, gambar ke PDF, DOCX/TXT ke PDF, TXT ke Word, plus pratinjau PDF dan gambar di editor. Semua diproses lokal di perangkat.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-x86_64.apk"
     }
 }
