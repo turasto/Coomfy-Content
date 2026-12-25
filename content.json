@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T16:46:00Z",
+    "updatedAt": "2026-12-25T17:02:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2204,
-        "versionName": "1.36.34",
+        "versionCode": 2205,
+        "versionName": "1.36.35",
         "mandatory": false,
-        "notes": "Baru: Magic Scan Actions di Scanner & OCR — struk otomatis dikenali dan bisa langsung dicatat ke MyFinancial, undangan jadi agenda, KTP/KK/NPWP/BPJS/SIM/Paspor tersimpan terenkripsi di MyVault, serta sensor otomatis NIK/KK/NPWP/telepon/email dengan kotak hitam pada salinan scan. Plus PDF Toolkit: gabung, ambil/pisah halaman, urutkan, watermark, dan kompres PDF. Semua diproses lokal di HP.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.34/Coomfy-1.36.34-x86_64.apk"
+        "notes": "QuickOffice v2 — alternatif Microsoft Office closed-loop: Word (DOCX/DOC/ODT/RTF/HTML/MD), Excel (XLSX/XLS/ODS/CSV/TSV) dengan formula bar + formula SUM/AVERAGE/IF/ROUND dll, PowerPoint (PPTX/PPT/PPSX/ODP) dengan slideshow layar penuh, PDF viewer internal + PDF Toolkit. Tampilan desktop ala Office di tablet (ribbon, panel slide/halaman), dan file Office/PDF dari chat, komunitas, MyStorage, MyFile kini terbuka langsung di dalam Coomfy tanpa aplikasi lain.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-x86_64.apk"
     }
 }
