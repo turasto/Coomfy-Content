@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T06:16:38Z",
+    "updatedAt": "2026-12-25T07:15:30Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2196,
-        "versionName": "1.36.26",
+        "versionCode": 2197,
+        "versionName": "1.36.27",
         "mandatory": false,
-        "notes": "Hadir MyEditor di MySpace: word processor open-source untuk membuat dan mengedit .docx, .doc, .txt, serta design.fy (validasi JSON dan terapkan design langsung). Konversi dokumen ke/dari PDF, Word, TXT, dan JPG: PDF ke Word/TXT/JPG, gambar ke PDF, DOCX/TXT ke PDF, TXT ke Word, plus pratinjau PDF dan gambar di editor. Semua diproses lokal di perangkat.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.26/Coomfy-1.36.26-x86_64.apk"
+        "notes": "Hadir ESign di MySpace: tanda tangan digital untuk PDF, Word, dan gambar memakai spesimen tanda tangan. Kunci ECDSA P-256 tersimpan aman di Android Keystore, metadata SHA-256 ditandatangani secara kriptografis dan tertanam di PDF bersama halaman sertifikat + QR. Fitur Periksa keaslian memverifikasi ulang dokumen serta mengenali kunci dan spesimen perangkat. Semua diproses lokal.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.27/Coomfy-1.36.27-x86_64.apk"
     }
 }
