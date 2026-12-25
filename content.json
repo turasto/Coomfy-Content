@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T17:02:00Z",
+    "updatedAt": "2026-12-25T17:15:30Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2205,
-        "versionName": "1.36.35",
+        "versionCode": 2206,
+        "versionName": "1.36.36",
         "mandatory": false,
-        "notes": "Coomfy Office v2 — alternatif Microsoft Office closed-loop: Word (DOCX/DOC/ODT/RTF/HTML/MD), Excel (XLSX/XLS/ODS/CSV/TSV) dengan formula bar + formula SUM/AVERAGE/IF/ROUND, PowerPoint (PPTX/PPT/PPSX/ODP) + slideshow layar penuh, PDF viewer internal + PDF Toolkit. Tampilan desktop ala Office di tablet (ribbon, panel slide/halaman); file Office/PDF dari chat, komunitas, MyStorage, MyFile terbuka langsung di Coomfy tanpa aplikasi lain.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.35/Coomfy-1.36.35-x86_64.apk"
+        "notes": "Coomfy Companion — tampilkan Coomfy di komputer lewat browser dengan layout desktop landscape (bukan mirror portrait HP): buka Beranda, Coomfy Office (Word/Excel/PowerPoint/PDF + slideshow), Agenda & Tasks, dan Feed Komunitas. Cukup Wi-Fi yang sama, tanpa internet & tanpa install; buka menu Tampilkan di Komputer di MySpace/Pengaturan, ketuk Mulai, lalu masukkan alamat + PIN 6 digit di browser komputer.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.36/Coomfy-1.36.36-x86_64.apk"
     }
 }
