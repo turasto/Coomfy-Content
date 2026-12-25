@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T07:58:00Z",
+    "updatedAt": "2026-12-25T08:41:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2198,
-        "versionName": "1.36.28",
+        "versionCode": 2199,
+        "versionName": "1.36.29",
         "mandatory": false,
-        "notes": "MySpace makin lengkap: Scanner dokumen dengan OCR (simpan PDF/JPG/TXT ke MyEditor dan lanjut ke ESign), MyVault brankas terenkripsi AES-256-GCM + App Lock biometrik/PIN, sinkron tugas dan agenda ke kalender HP plus widget Coomfy di layar utama, serta Backup terenkripsi portabel AES-256-GCM + PBKDF2 untuk dipulihkan lintas perangkat. Semua diproses lokal.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.28/Coomfy-1.36.28-x86_64.apk"
+        "notes": "Baru: Shortcut Bento kustom di Home! Buka Pengaturan > Shortcut Bento untuk memilih menu MySpace (MyNotes, MyEditor, ESign, Scanner, MyVault, Kalender, Backup, MyStorage, MyFinancial, Family Hub, Religi, VPN, Cuaca), mengurutkan ulang, dan memilih ukuran 1x1 atau 2x1. Aktifkan untuk mengganti 4 kartu bento bawaan di Home pada layout Complete/Simplicity. Pengaturan tersimpan otomatis di perangkat.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.29/Coomfy-1.36.29-x86_64.apk"
     }
 }
