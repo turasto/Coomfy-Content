@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T01:36:00Z",
+    "updatedAt": "2026-12-26T01:54:48Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2218,
-        "versionName": "1.36.48",
+        "versionCode": 2219,
+        "versionName": "1.36.49",
         "mandatory": false,
-        "notes": "ESign kini bisa memakai foto tanda tangan: di layar Spesimen tanda tangan tersedia tombol Unggah gambar tanda tangan dari galeri. Latar terang otomatis dihapus menjadi transparan dan gambar diskalakan rapi, lalu disimpan sebagai spesimen PNG yang dipakai untuk PDF, Word, dan gambar seperti tanda tangan yang digambar langsung.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-x86_64.apk"
+        "notes": "Coomfy Office di Companion kini bergaya pita Office dan punya 3 sumber berkas: HP (MyEditor), MyStorage, dan Laptop. Buka dokumen dari laptop lewat browser, edit memakai mesin Coomfy Office di HP, lalu simpan kembali ke berkas asli di laptop; berkas MyStorage yang disimpan otomatis diperbarui. Plus Feed Komunitas menampilkan gambar, video, dan pesan suara.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.49/Coomfy-1.36.49-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.49/Coomfy-1.36.49-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.49/Coomfy-1.36.49-x86_64.apk"
     }
 }
