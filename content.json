@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-25T23:24:29Z",
+    "updatedAt": "2026-12-26T00:22:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2211,
-        "versionName": "1.36.41",
+        "versionCode": 2212,
+        "versionName": "1.36.42",
         "mandatory": false,
-        "notes": "Companion tampil baru: desain lebih bersih dan mudah dibaca, menu baru (Beranda, Feed Komunitas, Agenda & Tasks dengan Checklist dan Notes, Chat, Coomfy Office dengan Presentasi, Pengaturan), agenda dan tugas berulang ikut tampil, checklist bisa dicentang dan ditambah dari komputer, Coomfy Office bergaya Office dengan tabel berkas, serta bahasa tampilan Indonesia dan English.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.41/Coomfy-1.36.41-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.41/Coomfy-1.36.41-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.41/Coomfy-1.36.41-x86_64.apk"
+        "notes": "Companion: agenda dan tugas berulang kini selalu tampil lengkap (ekspansi cadangan dari data kalender HP), dan kotak tulis catatan di Notes diperbesar sehingga isi catatan lebih mudah dibaca serta diedit dari komputer.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-x86_64.apk"
     }
 }
