@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T01:07:36Z",
+    "updatedAt": "2026-12-26T01:17:08Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2215,
-        "versionName": "1.36.45",
+        "versionCode": 2216,
+        "versionName": "1.36.46",
         "mandatory": false,
-        "notes": "Coomfy Office Excel: sisip baris di atas atau kolom di kiri sel terpilih, hapus baris atau kolom terpilih, tambah sheet baru, ganti nama sheet (tekan lama tab atau menu), dan hapus sheet, dengan pengaman minimal satu baris, kolom, dan sheet. Ribbon tablet dan menu toolbar ponsel mendapat aksi baris, kolom, dan sheet; bar tab sheet lebih rapi.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.45/Coomfy-1.36.45-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.45/Coomfy-1.36.45-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.45/Coomfy-1.36.45-x86_64.apk"
+        "notes": "Coomfy Office Presentasi: editor slide di HP untuk menambah, mengedit judul dan poin, menghapus, dan menggeser urutan slide, lalu menyimpannya sebagai file PPTX valid yang bisa dibuka PowerPoint, Google Slides, dan Coomfy. Pembaca PPTX juga diperbaiki untuk file berformat standar Office; slideshow serta ekspor PDF dan TXT tetap tersedia.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-x86_64.apk"
     }
 }
