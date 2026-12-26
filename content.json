@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T01:27:52Z",
+    "updatedAt": "2026-12-26T01:36:00Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2217,
-        "versionName": "1.36.47",
+        "versionCode": 2218,
+        "versionName": "1.36.48",
         "mandatory": false,
-        "notes": "Companion Feed Komunitas kini menampilkan gambar (klik untuk perbesar), grid foto, video, dan pesan suara seperti di aplikasi, termasuk media di komentar. Viewer PDF Coomfy Office mendapat menu Aksi PDF: tambah catatan PDF, Alat PDF, tanda tangani di ESign, dan konversi di MyEditor.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-x86_64.apk"
+        "notes": "ESign kini bisa memakai foto tanda tangan: di layar Spesimen tanda tangan tersedia tombol Unggah gambar tanda tangan dari galeri. Latar terang otomatis dihapus menjadi transparan dan gambar diskalakan rapi, lalu disimpan sebagai spesimen PNG yang dipakai untuk PDF, Word, dan gambar seperti tanda tangan yang digambar langsung.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.48/Coomfy-1.36.48-x86_64.apk"
     }
 }
