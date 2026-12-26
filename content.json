@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T00:22:00Z",
+    "updatedAt": "2026-12-26T00:45:40Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2212,
-        "versionName": "1.36.42",
+        "versionCode": 2213,
+        "versionName": "1.36.43",
         "mandatory": false,
-        "notes": "Companion: agenda dan tugas berulang kini selalu tampil lengkap (ekspansi cadangan dari data kalender HP), dan kotak tulis catatan di Notes diperbesar sehingga isi catatan lebih mudah dibaca serta diedit dari komputer.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.42/Coomfy-1.36.42-x86_64.apk"
+        "notes": "Coomfy Office kini punya Home Office terpadu di MySpace dan Shortcut Bento: buat dokumen Word, teks, dan spreadsheet baru; buka Alat PDF serta Impor dan konversi; kelola semua berkas workspace dengan filter Semua, Dokumen, Spreadsheet, Presentasi, PDF dan pencarian. Semua berkas tetap terbuka langsung di Coomfy Office.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-x86_64.apk"
     }
 }
