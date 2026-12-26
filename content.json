@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T00:45:40Z",
+    "updatedAt": "2026-12-26T00:58:31Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2213,
-        "versionName": "1.36.43",
+        "versionCode": 2214,
+        "versionName": "1.36.44",
         "mandatory": false,
-        "notes": "Coomfy Office kini punya Home Office terpadu di MySpace dan Shortcut Bento: buat dokumen Word, teks, dan spreadsheet baru; buka Alat PDF serta Impor dan konversi; kelola semua berkas workspace dengan filter Semua, Dokumen, Spreadsheet, Presentasi, PDF dan pencarian. Semua berkas tetap terbuka langsung di Coomfy Office.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.43/Coomfy-1.36.43-x86_64.apk"
+        "notes": "Coomfy Office Word: sisip gambar dari galeri langsung ke dokumen (ikut tersimpan saat ekspor HTML/DOCX/PDF), plus Cari dan ganti untuk mengganti teks di seluruh dokumen hingga 500 kemunculan sekaligus. Toolbar ponsel dan ribbon tablet kini menampilkan tombol Gambar dan Cari dan ganti, dengan header ribbon yang lebih rapi.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.44/Coomfy-1.36.44-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.44/Coomfy-1.36.44-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.44/Coomfy-1.36.44-x86_64.apk"
     }
 }
