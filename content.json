@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-26T01:17:08Z",
+    "updatedAt": "2026-12-26T01:27:52Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2216,
-        "versionName": "1.36.46",
+        "versionCode": 2217,
+        "versionName": "1.36.47",
         "mandatory": false,
-        "notes": "Coomfy Office Presentasi: editor slide di HP untuk menambah, mengedit judul dan poin, menghapus, dan menggeser urutan slide, lalu menyimpannya sebagai file PPTX valid yang bisa dibuka PowerPoint, Google Slides, dan Coomfy. Pembaca PPTX juga diperbaiki untuk file berformat standar Office; slideshow serta ekspor PDF dan TXT tetap tersedia.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.46/Coomfy-1.36.46-x86_64.apk"
+        "notes": "Companion Feed Komunitas kini menampilkan gambar (klik untuk perbesar), grid foto, video, dan pesan suara seperti di aplikasi, termasuk media di komentar. Viewer PDF Coomfy Office mendapat menu Aksi PDF: tambah catatan PDF, Alat PDF, tanda tangani di ESign, dan konversi di MyEditor.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.47/Coomfy-1.36.47-x86_64.apk"
     }
 }
