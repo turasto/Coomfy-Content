@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-27T20:48:03Z",
+    "updatedAt": "2026-12-27T22:33:11Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2223,
-        "versionName": "1.36.53",
+        "versionCode": 2224,
+        "versionName": "1.36.54",
         "mandatory": false,
-        "notes": "Coomfy Office Word di tablet Android makin lengkap: tab Referensi (Daftar Isi, catatan kaki/akhir, sitasi dan daftar pustaka APA/Harvard/IEEE, keterangan, Daftar Gambar, rujukan silang, indeks, daftar otoritas), Format Painter, Ubah Huruf, Efek Teks, Judul 4 dan Quote, Shapes, Icons, 3D Models, SmartArt, Chart, header/footer/nomor halaman, hentian halaman, garis horizontal, Lacak Perubahan dengan Panel Tinjauan, Terima/Tolak Semua, serta Web Layout, Outline, Draft, dan zoom. Ponsel ringkas.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-x86_64.apk"
+        "notes": "Companion kini punya File Manager (buka gambar, video, audio, teks, PDF, Office dari HP, galeri, dan MyStorage; tarik & lepas atau pilih file untuk unggah ke HP). Feed menampilkan gambar, video, dan suara dengan deteksi media lebih andal. Chat bergaya baru dengan avatar dan kirim lampiran lewat drag & drop. Word tablet Android: tabel teks, tangkapan layar halaman, urutkan paragraf, warna latar paragraf, hentian kolom/baris, dan daftar referensi tersimpan setelah dokumen dibuka ulang.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-x86_64.apk"
     }
 }
