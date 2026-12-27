@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-27T15:00:37Z",
+    "updatedAt": "2026-12-27T16:50:25Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2220,
-        "versionName": "1.36.50",
+        "versionCode": 2221,
+        "versionName": "1.36.51",
         "mandatory": false,
-        "notes": "Companion Opsi B (Mirror Layar HP) kini aktif: tampilkan layar HP langsung di browser komputer lewat MediaProjection dan LAN HTTPS/TLS. Mulai atau hentikan mirror dari kartu Mirror Layar HP di menu Tampilkan di Komputer atau dari menu Mirror Layar di Companion web, lengkap dengan tombol layar penuh dan notifikasi Hentikan. Android meminta izin rekam layar setiap kali mirror dimulai; gambar layar tanpa suara.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.50/Coomfy-1.36.50-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.50/Coomfy-1.36.50-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.50/Coomfy-1.36.50-x86_64.apk"
+        "notes": "Coomfy Office Word kini terasa seperti Microsoft Word: di Companion web dan tablet Android landscape tersedia bilah judul biru, tab Berkas sampai Tampilan, pita perintah lengkap, halaman putih dengan penggaris, bilah status, dan Backstage File. Format huruf dan paragraf, tabel, gambar, tautan, cari dan ganti, margin, zoom, mode baca, hingga layar penuh tersedia. Ponsel non-tablet tetap memakai tampilan minimal.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.51/Coomfy-1.36.51-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.51/Coomfy-1.36.51-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.51/Coomfy-1.36.51-x86_64.apk"
     }
 }
