@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-27T22:33:11Z",
+    "updatedAt": "2026-12-27T23:28:42Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2224,
-        "versionName": "1.36.54",
+        "versionCode": 2225,
+        "versionName": "1.36.55",
         "mandatory": false,
-        "notes": "Companion kini punya File Manager (buka gambar, video, audio, teks, PDF, Office dari HP, galeri, dan MyStorage; tarik & lepas atau pilih file untuk unggah ke HP). Feed menampilkan gambar, video, dan suara dengan deteksi media lebih andal. Chat bergaya baru dengan avatar dan kirim lampiran lewat drag & drop. Word tablet Android: tabel teks, tangkapan layar halaman, urutkan paragraf, warna latar paragraf, hentian kolom/baris, dan daftar referensi tersimpan setelah dokumen dibuka ulang.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.54/Coomfy-1.36.54-x86_64.apk"
+        "notes": "Menu Presentasi di Companion kini menampilkan PPTX, PPT, PPSX, dan ODP dari HP, MyStorage, dan laptop, lalu merender tampilan slide PPTX asli: latar, bentuk, warna, teks, bullet, dan gambar di kanvas presentasi dan slideshow. Teks speaker notes tidak lagi ikut tampil. Presentasi dari MyStorage diunduh otomatis, dan ukuran slide menyesuaikan layar.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-x86_64.apk"
     }
 }
