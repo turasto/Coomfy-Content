@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-27T17:06:14Z",
+    "updatedAt": "2026-12-27T20:48:03Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2222,
-        "versionName": "1.36.52",
+        "versionCode": 2223,
+        "versionName": "1.36.53",
         "mandatory": false,
-        "notes": "Coomfy Office Word di Companion web makin lengkap: tab Referensi, Format Painter, ubah huruf, efek teks, daftar bertingkat, urutkan, warna latar dan batas paragraf, tanda paragraf, galeri gaya, bentuk, ikon, 3D, SmartArt, grafik, tangkapan layar, header-footer, nomor halaman, ukuran dan kolom, hentian, nomor baris, indentasi, daftar isi, catatan kaki, sitasi, daftar pustaka, keterangan, indeks, otoritas, lacak perubahan, mode Web/Outline/Draft, dan bahasa mengikuti setelan aplikasi HP.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.52/Coomfy-1.36.52-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.52/Coomfy-1.36.52-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.52/Coomfy-1.36.52-x86_64.apk"
+        "notes": "Coomfy Office Word di tablet Android makin lengkap: tab Referensi (Daftar Isi, catatan kaki/akhir, sitasi dan daftar pustaka APA/Harvard/IEEE, keterangan, Daftar Gambar, rujukan silang, indeks, daftar otoritas), Format Painter, Ubah Huruf, Efek Teks, Judul 4 dan Quote, Shapes, Icons, 3D Models, SmartArt, Chart, header/footer/nomor halaman, hentian halaman, garis horizontal, Lacak Perubahan dengan Panel Tinjauan, Terima/Tolak Semua, serta Web Layout, Outline, Draft, dan zoom. Ponsel ringkas.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.53/Coomfy-1.36.53-x86_64.apk"
     }
 }
