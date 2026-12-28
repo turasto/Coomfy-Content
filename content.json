@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-27T23:28:42Z",
+    "updatedAt": "2026-12-28T00:10:08Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2225,
-        "versionName": "1.36.55",
+        "versionCode": 2226,
+        "versionName": "1.36.56",
         "mandatory": false,
-        "notes": "Menu Presentasi di Companion kini menampilkan PPTX, PPT, PPSX, dan ODP dari HP, MyStorage, dan laptop, lalu merender tampilan slide PPTX asli: latar, bentuk, warna, teks, bullet, dan gambar di kanvas presentasi dan slideshow. Teks speaker notes tidak lagi ikut tampil. Presentasi dari MyStorage diunduh otomatis, dan ukuran slide menyesuaikan layar.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.55/Coomfy-1.36.55-x86_64.apk"
+        "notes": "Presentasi Companion makin lengkap: SmartArt, grafik (batang, garis, pie, donat, area, radar), dan tabel di dalam PPTX kini dikenali dan dirender, termasuk gambar slide beresolusi penuh sehingga slide tidak kosong lagi. Mode slideshow kini layar penuh tanpa terpotong: ukuran slide menyesuaikan lebar dan tinggi layar, tombol Layar penuh ditambahkan. Presentasi dari HP, MyStorage, dan laptop tetap didukung.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-x86_64.apk"
     }
 }
