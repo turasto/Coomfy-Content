@@ -7,7 +7,7 @@
         "versionCode": 2226,
         "versionName": "1.36.56",
         "mandatory": false,
-        "notes": "Presentasi Companion makin lengkap: SmartArt, grafik (batang, garis, pie, donat, area, radar), dan tabel di dalam PPTX kini dikenali dan dirender, termasuk gambar slide beresolusi penuh sehingga slide tidak kosong lagi. Mode slideshow kini layar penuh tanpa terpotong: ukuran slide menyesuaikan lebar dan tinggi layar, tombol Layar penuh ditambahkan. Presentasi dari HP, MyStorage, dan laptop tetap didukung.",
+        "notes": "Presentasi Companion dan Coomfy Office Android makin lengkap: SmartArt, grafik, tabel, dan slide gambar penuh di PPTX tampil di Companion; slideshow Companion layar penuh tanpa terpotong dengan tombol Layar penuh. Di aplikasi Android, berkas PPTX, PPSX, PPT, dan ODP dibuka di layar Presentasi Coomfy Office dengan tampilan slide asli (gambar, bentuk, SmartArt, grafik, tabel) dan slideshow layar penuh. Ponsel ringkas.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-x86_64.apk"
