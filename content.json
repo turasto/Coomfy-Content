@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-29T12:45:19Z",
+    "updatedAt": "2026-12-29T00:42:04Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2228,
-        "versionName": "1.36.58",
+        "versionCode": 2227,
+        "versionName": "1.36.57",
         "mandatory": false,
-        "notes": "Feed di Beranda kini mencampur postingan personal dari teman dan postingan komunitas dalam satu aliran yang diurutkan dari yang terbaru. Pengingat OXIE dan undangan meeting tidak lagi menampilkan nomor/ID numerik sebagai nama pengundang, melainkan nama yang ramah. Halaman berikutnya juga diurutkan ulang sehingga urutan feed tetap konsisten.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.58/Coomfy-1.36.58-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.58/Coomfy-1.36.58-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.58/Coomfy-1.36.58-x86_64.apk"
+        "notes": "Transfer file di MyFile: kirim berkas lewat Companion, Wi-Fi Direct antar-HP tanpa internet (termasuk mode Terima), atau aplikasi lain seperti WhatsApp dan email. Coomfy juga terdaftar sebagai pembuka dokumen Office/PDF (.docx, .doc, .xlsx, .xls, .pptx, .ppt, .pdf, dan lainnya) sehingga bisa dipilih dan dijadikan aplikasi default di Android.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-x86_64.apk"
     }
 }
