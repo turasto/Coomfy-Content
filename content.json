@@ -7,7 +7,7 @@
         "versionCode": 2230,
         "versionName": "1.36.60",
         "mandatory": false,
-        "notes": "MySpace lebih rapi: MyEditor, Scanner, PDF Toolkit, dan ESign digabung ke MyOffice; Tampilkan di Komputer menjadi Companion (hanya di MySpace); Talkie Offline bisa dipilih dari Talkie di Home; Coomfy Wrapped dihapus; ada Pengaturan Menu MySpace; widget layar utama diperbaiki dan pratinjau tautan YouTube tampil di detail postingan ProfileMe.",
+        "notes": "MySpace lebih rapi: MyEditor, Scanner, PDF Toolkit, dan ESign digabung ke MyOffice; Tampilkan di Komputer menjadi Companion (hanya di MySpace); Talkie Offline bisa dipilih dari Talkie di Home; Coomfy Wrapped dihapus; ada Pengaturan Menu MySpace; widget layar utama diperbaiki; pratinjau tautan YouTube tampil di detail postingan ProfileMe; pratinjau Shortcut Bento kini lebih modern dengan ikon berwarna tiap shortcut.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-x86_64.apk"
