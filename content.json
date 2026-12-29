@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-29T14:18:56Z",
+    "updatedAt": "2026-12-29T14:43:59Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2229,
-        "versionName": "1.36.59",
+        "versionCode": 2230,
+        "versionName": "1.36.60",
         "mandatory": false,
-        "notes": "Polling pada postingan kini juga tampil dan bisa divoting langsung dari daftar postingan di ProfileMe (sebelumnya hanya muncul saat membuka detail postingan). Tampilan kartu polling mengikuti Feed Beranda dan hasil voting langsung sinkron dengan halaman detail.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.59/Coomfy-1.36.59-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.59/Coomfy-1.36.59-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.59/Coomfy-1.36.59-x86_64.apk"
+        "notes": "MySpace lebih rapi: MyEditor, Scanner, PDF Toolkit, dan ESign digabung ke MyOffice; Tampilkan di Komputer menjadi Companion (hanya di MySpace); Talkie Offline bisa dipilih dari Talkie di Home; Coomfy Wrapped dihapus; ada Pengaturan Menu MySpace; widget layar utama diperbaiki dan pratinjau tautan YouTube tampil di detail postingan ProfileMe.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-x86_64.apk"
     }
 }
