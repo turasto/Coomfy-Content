@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-29T14:43:59Z",
+    "updatedAt": "2026-12-29T22:58:09Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2230,
-        "versionName": "1.36.60",
+        "versionCode": 2231,
+        "versionName": "1.36.61",
         "mandatory": false,
-        "notes": "MySpace lebih rapi: MyEditor, Scanner, PDF Toolkit, dan ESign digabung ke MyOffice; Tampilkan di Komputer menjadi Companion (hanya di MySpace); Talkie Offline bisa dipilih dari Talkie di Home; Coomfy Wrapped dihapus; ada Pengaturan Menu MySpace; widget layar utama diperbaiki; pratinjau tautan YouTube tampil di detail postingan ProfileMe; pratinjau Shortcut Bento kini lebih modern dengan ikon berwarna tiap shortcut.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.60/Coomfy-1.36.60-x86_64.apk"
+        "notes": "Perbaikan widget layar utama: widget Coomfy tidak lagi menampilkan \"Can't load widget\" dan kini bisa dimuat serta ditambahkan ke layar utama (termasuk HyperOS/Xiaomi dan launcher lain). Widget tetap menampilkan jumlah tugas aktif dan agenda terdekat dengan tema warna pilihanmu.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.61/Coomfy-1.36.61-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.61/Coomfy-1.36.61-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.61/Coomfy-1.36.61-x86_64.apk"
     }
 }
