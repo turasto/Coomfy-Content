@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-28T00:10:08Z",
+    "updatedAt": "2026-12-29T00:42:04Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2226,
-        "versionName": "1.36.56",
+        "versionCode": 2227,
+        "versionName": "1.36.57",
         "mandatory": false,
-        "notes": "Presentasi Companion dan Coomfy Office Android makin lengkap: SmartArt, grafik, tabel, dan slide gambar penuh di PPTX tampil di Companion; slideshow Companion layar penuh tanpa terpotong dengan tombol Layar penuh. Di aplikasi Android, berkas PPTX, PPSX, PPT, dan ODP dibuka di layar Presentasi Coomfy Office dengan tampilan slide asli (gambar, bentuk, SmartArt, grafik, tabel) dan slideshow layar penuh. Ponsel ringkas.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.56/Coomfy-1.36.56-x86_64.apk"
+        "notes": "Transfer file di MyFile: kirim berkas lewat Companion, Wi-Fi Direct antar-HP tanpa internet (termasuk mode Terima), atau aplikasi lain seperti WhatsApp dan email. Coomfy juga terdaftar sebagai pembuka dokumen Office/PDF (.docx, .doc, .xlsx, .xls, .pptx, .ppt, .pdf, dan lainnya) sehingga bisa dipilih dan dijadikan aplikasi default di Android.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.57/Coomfy-1.36.57-x86_64.apk"
     }
 }
