@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-30T15:25:37Z",
+    "updatedAt": "2026-12-30T15:56:12Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2235,
-        "versionName": "1.36.65",
+        "versionCode": 2236,
+        "versionName": "1.36.66",
         "mandatory": false,
-        "notes": "Tampilan Home kini bisa diatur di semua Layout: tambah atau hapus kartu agenda besar, bento, avatar cerita, dan komunitas lewat Profil > Preferensi > Tampilan Home. Pengaturan disimpan per layout (Advanced, Rally, Complete, Simplicity, Avatar, Custom), lengkap dengan tombol reset ke default. Layout Rally tetap menampilkan komunitas bulat.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-x86_64.apk"
+        "notes": "Chat BLE menyatu dengan Chat biasa: pengguna BLE muncul di daftar chat yang sama dengan lingkar biru dan label BLE, pesan masuk lewat thread yang sama. BLE mesh dibuat lebih hemat daya agar aplikasi tidak lambat. Geser avatar cerita dan komunitas di Home kini lebih lancar karena tidak lagi memicu muat ulang feed.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-x86_64.apk"
     }
 }
