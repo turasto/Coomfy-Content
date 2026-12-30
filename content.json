@@ -7,7 +7,7 @@
         "versionCode": 2236,
         "versionName": "1.36.66",
         "mandatory": false,
-        "notes": "Chat BLE menyatu dengan Chat biasa: pengguna BLE muncul di daftar chat yang sama dengan lingkar biru dan label BLE, pesan masuk lewat thread yang sama. BLE mesh dibuat lebih hemat daya. Geser avatar/komunitas di Home lebih lancar, dan pindah tab Home, Tugas, Komunitas, Chat, Keuangan kini lebih cepat.",
+        "notes": "Chat BLE menyatu dengan Chat biasa: pengguna BLE muncul di daftar chat yang sama dengan lingkar biru dan label BLE, pesan masuk lewat thread yang sama. BLE mesh dibuat lebih hemat daya. Geser avatar/komunitas di Home lebih lancar, pindah tab utama lebih cepat, dan pindah submenu Chat kini instan tanpa patah-patah.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-x86_64.apk"
