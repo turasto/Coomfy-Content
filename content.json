@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-29T23:17:48Z",
+    "updatedAt": "2026-12-30T14:32:05Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2232,
-        "versionName": "1.36.62",
+        "versionCode": 2233,
+        "versionName": "1.36.63",
         "mandatory": false,
-        "notes": "Tampilan Talkie Offline kini seragam dengan Talkie Online: layar HT Transceiver gelap yang sama untuk keduanya. Pilihan mode Online / Offline (Wi-Fi) dipindah ke Pengaturan Talkie; setelah dipilih, tampilan Talkie tidak berubah, hanya cara terhubung yang berganti. Sesi offline, teks terenkripsi, QR, dan Via IP tetap ada di kartu Saluran.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.62/Coomfy-1.36.62-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.62/Coomfy-1.36.62-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.62/Coomfy-1.36.62-x86_64.apk"
+        "notes": "Layout baru Advanced: Home dengan jam analog berdetak, kartu agenda ungu, cerita, komunitas, kabar terbaru, bilah bawah mengambang, dan pintasan cepat. Chat Offgrid hadir di Pengaturan: BLE mesh relay terenkripsi end-to-end tanpa internet, plus opsi Meshtastic (Soon). Presentasi Office (PPT, PDF, Word, Excel) kini bisa di-cast langsung ke TV Chromecast/DLNA.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.63/Coomfy-1.36.63-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.63/Coomfy-1.36.63-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.63/Coomfy-1.36.63-x86_64.apk"
     }
 }
