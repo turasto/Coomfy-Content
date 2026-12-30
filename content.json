@@ -7,7 +7,7 @@
         "versionCode": 2237,
         "versionName": "1.36.67",
         "mandatory": false,
-        "notes": "Tombol Oxie di Home dan menu Pintasan kini menjadi Voice chat: membuka layar Voice chat (chat Oxie dengan tombol mic ke Oxie Voice) sehingga alur teks maupun suara lebih jelas. Kartu bento menampilkan Voice chat - Tanya Oxie, dan judul layar Oxie menjadi Voice chat.",
+        "notes": "Tombol Oxie di Home dan menu Pintasan menjadi Voice chat yang membuka chat Oxie dengan tombol mic ke Oxie Voice. Profil baru: kartu ungu dengan highlight Level Platinum & XP, tanpa info tugas selesai. Chat lebih snappy saat dibuka dan keyboard naik lebih halus.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-x86_64.apk"
