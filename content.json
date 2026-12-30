@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-30T16:31:25Z",
+    "updatedAt": "2026-12-30T17:05:09Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2237,
-        "versionName": "1.36.67",
+        "versionCode": 2238,
+        "versionName": "1.36.68",
         "mandatory": false,
-        "notes": "Tombol Oxie di Home dan menu Pintasan menjadi Voice chat yang membuka chat Oxie dengan tombol mic ke Oxie Voice. Profil baru: kartu ungu dengan highlight Level Platinum & XP, tanpa info tugas selesai. Chat lebih snappy saat dibuka dan keyboard naik lebih halus.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-x86_64.apk"
+        "notes": "Tombol pintasan dan kartu Bento kembali memakai nama Oxie (tetap membuka layar Voice chat dengan mic ke Oxie Voice). Tautan di bagian Kabar terbaru kini Explore feeds (bukan Find communities). Profil lebih ringkas: Level Platinum & XP tampil bersebelahan dengan jumlah Komunitas. Perubahan 1.36.67 tetap: Profil baru, Chat lebih snappy, angkat keyboard lebih halus.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.68/Coomfy-1.36.68-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.68/Coomfy-1.36.68-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.68/Coomfy-1.36.68-x86_64.apk"
     }
 }
