@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-30T15:56:12Z",
+    "updatedAt": "2026-12-30T16:31:25Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2236,
-        "versionName": "1.36.66",
+        "versionCode": 2237,
+        "versionName": "1.36.67",
         "mandatory": false,
-        "notes": "Chat BLE menyatu dengan Chat biasa: pengguna BLE muncul di daftar chat yang sama dengan lingkar biru dan label BLE, pesan masuk lewat thread yang sama. BLE mesh dibuat lebih hemat daya. Geser avatar/komunitas di Home lebih lancar, pindah tab utama lebih cepat, dan pindah submenu Chat kini instan tanpa patah-patah.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.66/Coomfy-1.36.66-x86_64.apk"
+        "notes": "Tombol Oxie di Home dan menu Pintasan kini menjadi Voice chat: membuka layar Voice chat (chat Oxie dengan tombol mic ke Oxie Voice) sehingga alur teks maupun suara lebih jelas. Kartu bento menampilkan Voice chat - Tanya Oxie, dan judul layar Oxie menjadi Voice chat.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.67/Coomfy-1.36.67-x86_64.apk"
     }
 }
