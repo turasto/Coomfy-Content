@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-30T15:00:35Z",
+    "updatedAt": "2026-12-30T15:25:37Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2234,
-        "versionName": "1.36.64",
+        "versionCode": 2235,
+        "versionName": "1.36.65",
         "mandatory": false,
-        "notes": "Layout baru Rally hadir: sama seperti Advanced dengan jam analog berdetak, kartu agenda ungu, kabar terbaru, bilah bawah mengambang, dan pintasan cepat, tetapi di Home tidak ada avatar cerita - hanya komunitas yang tampil bulat seukuran avatar. Layout Advanced, Complete, Simplicity, Avatar, dan Custom tetap tersedia di Profil > Preferensi > Layout.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.64/Coomfy-1.36.64-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.64/Coomfy-1.36.64-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.64/Coomfy-1.36.64-x86_64.apk"
+        "notes": "Tampilan Home kini bisa diatur di semua Layout: tambah atau hapus kartu agenda besar, bento, avatar cerita, dan komunitas lewat Profil > Preferensi > Tampilan Home. Pengaturan disimpan per layout (Advanced, Rally, Complete, Simplicity, Avatar, Custom), lengkap dengan tombol reset ke default. Layout Rally tetap menampilkan komunitas bulat.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.65/Coomfy-1.36.65-x86_64.apk"
     }
 }
