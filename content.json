@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-30T22:41:11Z",
+    "updatedAt": "2026-12-31T00:32:46Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2239,
-        "versionName": "1.36.69",
+        "versionCode": 2240,
+        "versionName": "1.36.70",
         "mandatory": false,
-        "notes": "Home lebih rapi: judul Kabar terbaru dan Komunitas diganti tombol Lihat semua di ujung strip (Lihat semua chat di strip avatar, Lihat semua komunitas di strip komunitas); feed tampil langsung tanpa judul. Perubahan 1.36.68 tetap: label Oxie di Pintasan & Bento dan kartu Profil ringkas.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.69/Coomfy-1.36.69-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.69/Coomfy-1.36.69-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.69/Coomfy-1.36.69-x86_64.apk"
+        "notes": "Oxie chat kini punya Voice note: rekam perintah satu arah, transkrip otomatis, lalu Oxie menentukan aksi (buat jadwal meeting dengan konfirmasi atau catat ke MyNotes dengan judul dan ringkasan). Lampiran dokumen tersimpan di MyNotes dan MyStorage; ketuk dokumen untuk chat RAG khusus dokumen itu, lalu simpan kesimpulan diskusi ke MyNotes.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.70/Coomfy-1.36.70-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.70/Coomfy-1.36.70-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.70/Coomfy-1.36.70-x86_64.apk"
     }
 }
