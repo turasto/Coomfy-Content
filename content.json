@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-31T04:19:29Z",
+    "updatedAt": "2026-12-31T04:38:42Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2242,
-        "versionName": "1.36.72",
+        "versionCode": 2243,
+        "versionName": "1.36.73",
         "mandatory": false,
-        "notes": "Layout Komunitas dan Tugas diperbarui: kartu komunitas unggulan + daftar, tab Tugas kini Agenda, Checklist, dan Timeline dengan kartu gradien serta agenda timeline. Tombol (K) di Hari ini membuka Kanban layar penuh yang bisa digeser To-Do, Progress, Done.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-x86_64.apk"
+        "notes": "Oxie chat kini bisa memakai berkas yang sudah ada di MyStorage sebagai sumber RAG: pilih Lampiran > Pilih dari MyStorage. Berkas tidak diunggah ulang; teksnya disimpan di satu catatan MyNotes yang menunjuk file MyStorage yang sama, lalu ketuk kartu dokumen untuk chat RAG khusus dokumen itu. Tugas selesai kini tampil abu-abu dengan judul dicoret.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-x86_64.apk"
     }
 }
