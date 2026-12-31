@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-31T00:58:47Z",
+    "updatedAt": "2026-12-31T04:19:29Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2241,
-        "versionName": "1.36.71",
+        "versionCode": 2242,
+        "versionName": "1.36.72",
         "mandatory": false,
-        "notes": "Chat personal kini punya Flush: chat super secret lewat MQTT terenkripsi, tanpa disimpan di server maupun riwayat chat. Aktifkan Flush dari ikon gembok di chat personal, atur timer hapus pesan jika belum dibaca, dan kirim teks, foto, atau video. Semua data langsung hilang saat keluar dari halaman Flush.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.71/Coomfy-1.36.71-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.71/Coomfy-1.36.71-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.71/Coomfy-1.36.71-x86_64.apk"
+        "notes": "Layout Komunitas dan Tugas diperbarui: kartu komunitas unggulan + daftar, tab Tugas kini Agenda, Checklist, dan Timeline dengan kartu gradien serta agenda timeline. Tombol (K) di Hari ini membuka Kanban layar penuh yang bisa digeser To-Do, Progress, Done.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.72/Coomfy-1.36.72-x86_64.apk"
     }
 }
