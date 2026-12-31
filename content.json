@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-31T04:38:42Z",
+    "updatedAt": "2026-12-31T05:36:07Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2243,
-        "versionName": "1.36.73",
+        "versionCode": 2244,
+        "versionName": "1.36.74",
         "mandatory": false,
-        "notes": "Oxie chat kini bisa memakai berkas yang sudah ada di MyStorage sebagai sumber RAG: pilih Lampiran > Pilih dari MyStorage. Berkas tidak diunggah ulang; teksnya disimpan di satu catatan MyNotes yang menunjuk file MyStorage yang sama, lalu ketuk kartu dokumen untuk chat RAG khusus dokumen itu. Tugas selesai kini tampil abu-abu dengan judul dicoret.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.73/Coomfy-1.36.73-x86_64.apk"
+        "notes": "Fitur Religi (Islam): jadwal sholat otomatis jadi tugas harian lewat toggle di Jadwal Sholat, dan Berdoa (Pray) kini otomatis ada di Tugas tersinkron lewat toggle Jadwalkan Berdoa - jika toggle dimatikan, opsi Berdoa di Tambah Tugas nonaktif. Mode grid Komunitas kini kartu ringkas dengan cover, logo menonjol, anggota + kategori, centang lime.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-x86_64.apk"
     }
 }
