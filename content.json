@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T03:54:16Z",
+    "updatedAt": "2027-01-01T04:34:33Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2245,
-        "versionName": "1.36.75",
+        "versionCode": 2246,
+        "versionName": "1.36.76",
         "mandatory": false,
-        "notes": "Voice note Oxie kini punya pilihan bahasa transkripsi: Indonesia (default) atau English, tersimpan otomatis dan tidak lagi jatuh ke bahasa Inggris. Akurasi ditingkatkan dengan menahan hasil akhir sebelum dikirim dan meminta bahasa yang dipilih secara eksplisit.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-x86_64.apk"
+        "notes": "Perapian penyimpanan: rekaman voice note chat kini tersimpan di folder recordings/chat/<tahun>/<bulan> dan rekaman lama dipindah otomatis. Upload MyNotes, Companion, dan dokumen Oxie masuk folder Coomfy di MyStorage; file lama di root MyStorage dirapikan otomatis ke folder sesuai jenisnya (rekaman, media, dokumen, uploads).",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.76/Coomfy-1.36.76-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.76/Coomfy-1.36.76-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.76/Coomfy-1.36.76-x86_64.apk"
     }
 }
