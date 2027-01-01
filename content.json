@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T13:09:29Z",
+    "updatedAt": "2027-01-01T16:00:28Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2252,
-        "versionName": "1.36.82",
+        "versionCode": 2253,
+        "versionName": "1.36.83",
         "mandatory": false,
-        "notes": "Logo resmi baru Coomfy! Ikon aplikasi, splash, favicon, dan logo dalam aplikasi memakai identitas terbaru. Mirror Layar Companion: Portrait/Landscape memutar layar HP sehingga tampil penuh seperti monitor; nama komunitas di kartu feed Home bisa diketuk ke halaman komunitas. Termasuk dialog pengungkapan kontrol layar Aksesibilitas Coomfy Remote Control (tanpa mengumpulkan/membagikan data layar), kontrol Mirror dari komputer, default Rally, nama user di chat/Oxie.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-x86_64.apk"
+        "notes": "Coomfy 1.36.83 hadir! 2nd Brain kini punya Graf 3D interaktif dengan tema yang mengikuti pilihanmu. Coomfy Office tampil baru: Home lebih rapi dan seluruh nama modul konsisten. Hapus chat kini tersimpan di server: hapus per pesan, hapus untuk saya, atau hapus seluruh riwayat chat personal. Video YouTube di feed tampil dengan thumbnail, judul, dan pemutar inline. Ada juga hub Keamanan, grafik 3D di Riwayat Pembaruan, serta perbaikan tema di banyak layar.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-x86_64.apk"
     }
 }
