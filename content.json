@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T12:56:19Z",
+    "updatedAt": "2027-01-01T13:09:29Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2251,
-        "versionName": "1.36.81",
+        "versionCode": 2252,
+        "versionName": "1.36.82",
         "mandatory": false,
-        "notes": "Pembaruan kepatuhan Play: sebelum mengaktifkan kontrol layar Aksesibilitas Coomfy Remote Control, kini muncul dialog pengungkapan jelas tentang fungsi, akses kontrol, dan bahwa tidak ada data yang dikumpulkan/dibagikan. Termasuk 1.36.80: Companion Mirror Layar bisa dikendalikan dari komputer (mouse/layar sentuh/keyboard), Portrait/Landscape, bantuan (?), default Rally, nama user di chat/notifikasi/Oxie. Perlu backend 9405004.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-x86_64.apk"
+        "notes": "Logo resmi baru Coomfy! Ikon aplikasi, splash screen, favicon, dan logo di dalam aplikasi kini memakai identitas terbaru. Termasuk 1.36.81: dialog pengungkapan dan persetujuan sebelum mengaktifkan kontrol layar Aksesibilitas Coomfy Remote Control; tidak ada data layar yang dikumpulkan/dibagikan. Termasuk 1.36.80: Mirror Layar bisa dikendalikan dari komputer, Portrait/Landscape, bantuan (?), default Rally, nama user di chat/notifikasi/Oxie.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-x86_64.apk"
     }
 }
