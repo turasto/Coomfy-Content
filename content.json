@@ -7,7 +7,7 @@
         "versionCode": 2252,
         "versionName": "1.36.82",
         "mandatory": false,
-        "notes": "Logo resmi baru Coomfy! Ikon aplikasi, splash screen, favicon, dan logo di dalam aplikasi kini memakai identitas terbaru. Termasuk 1.36.81: dialog pengungkapan dan persetujuan sebelum mengaktifkan kontrol layar Aksesibilitas Coomfy Remote Control; tidak ada data layar yang dikumpulkan/dibagikan. Termasuk 1.36.80: Mirror Layar bisa dikendalikan dari komputer, Portrait/Landscape, bantuan (?), default Rally, nama user di chat/notifikasi/Oxie.",
+        "notes": "Logo resmi baru Coomfy! Ikon aplikasi, splash, favicon, dan logo dalam aplikasi memakai identitas terbaru. Mirror Layar Companion: Portrait/Landscape memutar layar HP sehingga tampil penuh seperti monitor; nama komunitas di kartu feed Home bisa diketuk ke halaman komunitas. Termasuk dialog pengungkapan kontrol layar Aksesibilitas Coomfy Remote Control (tanpa mengumpulkan/membagikan data layar), kontrol Mirror dari komputer, default Rally, nama user di chat/Oxie.",
         "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-arm64-v8a.apk",
         "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-armeabi-v7a.apk",
         "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.82/Coomfy-1.36.82-x86_64.apk"
