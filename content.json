@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T11:52:32Z",
+    "updatedAt": "2027-01-01T12:56:19Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2250,
-        "versionName": "1.36.80",
+        "versionCode": 2251,
+        "versionName": "1.36.81",
         "mandatory": false,
-        "notes": "Companion makin lengkap: Mirror Layar HP kini bisa dikendalikan dari laptop & layar sentuh lewat mouse/keyboard (tap, geser, scroll, ketik, Back/Home/Recents) setelah layanan Aksesibilitas Coomfy Remote Control aktif, plus tampilan Portrait/Landscape. Header Companion dirapikan dan bantuan dipindah ke menu (?). Default layout kini Rally (Classic, font 90%, spacing 70%), dan nama pengguna pada chat/notifikasi/Oxie tidak lagi memakai kode. Perlu backend 9405004.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-x86_64.apk"
+        "notes": "Pembaruan kepatuhan Play: sebelum mengaktifkan kontrol layar Aksesibilitas Coomfy Remote Control, kini muncul dialog pengungkapan jelas tentang fungsi, akses kontrol, dan bahwa tidak ada data yang dikumpulkan/dibagikan. Termasuk 1.36.80: Companion Mirror Layar bisa dikendalikan dari komputer (mouse/layar sentuh/keyboard), Portrait/Landscape, bantuan (?), default Rally, nama user di chat/notifikasi/Oxie. Perlu backend 9405004.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.81/Coomfy-1.36.81-x86_64.apk"
     }
 }
