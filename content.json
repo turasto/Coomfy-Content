@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T07:59:22Z",
+    "updatedAt": "2027-01-01T10:38:31Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2247,
-        "versionName": "1.36.77",
+        "versionCode": 2248,
+        "versionName": "1.36.78",
         "mandatory": false,
-        "notes": "2nd Brain di MySpace: buku ide dengan Ringkasan Induk otomatis, timeline ide & rekaman dengan status aktif/digantikan/dibatalkan, tab Sumber berisi toggle & sinkronkan (Family Tree, Agenda & Tugas, Chat non-rahasia, Feed, MyStorage), serta Tanya 2nd Brain. Semua data tersimpan otomatis menjadi memori; chat Flush tidak pernah diindeks. Perlu backend terbaru (second-brain).",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.77/Coomfy-1.36.77-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.77/Coomfy-1.36.77-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.77/Coomfy-1.36.77-x86_64.apk"
+        "notes": "Perbaikan 2nd Brain: tombol Batal/Buat Buku di formulir buku dan Batal/Simpan & Ringkas di formulir ide kini selalu tampil di atas keyboard dan formulir bisa digulir. Ringkasan Induk lebih ringkas tanpa kalimat sapaan. Tanya 2nd Brain kini membaca Family Tree & agenda secara terstruktur meski data catatan banyak. Perlu backend terbaru (second-brain).",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.78/Coomfy-1.36.78-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.78/Coomfy-1.36.78-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.78/Coomfy-1.36.78-x86_64.apk"
     }
 }
