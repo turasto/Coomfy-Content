@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2026-12-31T05:36:07Z",
+    "updatedAt": "2027-01-01T03:54:16Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2244,
-        "versionName": "1.36.74",
+        "versionCode": 2245,
+        "versionName": "1.36.75",
         "mandatory": false,
-        "notes": "Fitur Religi (Islam): jadwal sholat otomatis jadi tugas harian lewat toggle di Jadwal Sholat, dan Berdoa (Pray) kini otomatis ada di Tugas tersinkron lewat toggle Jadwalkan Berdoa - jika toggle dimatikan, opsi Berdoa di Tambah Tugas nonaktif. Mode grid Komunitas kini kartu ringkas dengan cover, logo menonjol, anggota + kategori, centang lime.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.74/Coomfy-1.36.74-x86_64.apk"
+        "notes": "Voice note Oxie kini punya pilihan bahasa transkripsi: Indonesia (default) atau English, tersimpan otomatis dan tidak lagi jatuh ke bahasa Inggris. Akurasi ditingkatkan dengan menahan hasil akhir sebelum dikirim dan meminta bahasa yang dipilih secara eksplisit.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.75/Coomfy-1.36.75-x86_64.apk"
     }
 }
