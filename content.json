@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T11:02:34Z",
+    "updatedAt": "2027-01-01T11:52:32Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2249,
-        "versionName": "1.36.79",
+        "versionCode": 2250,
+        "versionName": "1.36.80",
         "mandatory": false,
-        "notes": "Perbaikan tombol formulir 2nd Brain: tombol Batal dan Buat Buku/Simpan di formulir buku serta Batal dan Simpan & Ringkas di formulir ide kini tampil dan bisa ditekan di atas keyboard (sebelumnya tertutup karena gaya tombol penuh). Formulir tetap bisa digulir. Butuh backend terbaru 8a9bf0b untuk Ringkasan Induk tanpa sapaan dan jawaban Family Tree/agenda yang lengkap.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.79/Coomfy-1.36.79-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.79/Coomfy-1.36.79-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.79/Coomfy-1.36.79-x86_64.apk"
+        "notes": "Companion makin lengkap: Mirror Layar HP kini bisa dikendalikan dari laptop & layar sentuh lewat mouse/keyboard (tap, geser, scroll, ketik, Back/Home/Recents) setelah layanan Aksesibilitas Coomfy Remote Control aktif, plus tampilan Portrait/Landscape. Header Companion dirapikan dan bantuan dipindah ke menu (?). Default layout kini Rally (Classic, font 90%, spacing 70%), dan nama pengguna pada chat/notifikasi/Oxie tidak lagi memakai kode. Perlu backend 9405004.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.80/Coomfy-1.36.80-x86_64.apk"
     }
 }
