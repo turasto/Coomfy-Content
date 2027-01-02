@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-01T16:00:28Z",
+    "updatedAt": "2027-01-02T01:41:57Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2253,
-        "versionName": "1.36.83",
+        "versionCode": 2254,
+        "versionName": "1.36.84",
         "mandatory": false,
-        "notes": "Coomfy 1.36.83 hadir! 2nd Brain kini punya Graf 3D interaktif dengan tema yang mengikuti pilihanmu. Coomfy Office tampil baru: Home lebih rapi dan seluruh nama modul konsisten. Hapus chat kini tersimpan di server: hapus per pesan, hapus untuk saya, atau hapus seluruh riwayat chat personal. Video YouTube di feed tampil dengan thumbnail, judul, dan pemutar inline. Ada juga hub Keamanan, grafik 3D di Riwayat Pembaruan, serta perbaikan tema di banyak layar.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.83/Coomfy-1.36.83-x86_64.apk"
+        "notes": "Coomfy 1.36.84! Feed YouTube kini lebih andal: kartu video menampilkan thumbnail, judul, channel, bisa diputar inline atau dibuka di YouTube, dan link rusak ditandai \"Video tidak tersedia\". Scroll Home lebih mulus tanpa lompat ke atas. Menu MySpace ditambahkan di Pintasan. Tampilan Coomfy Office mulai disesuaikan dengan desain baru: tab, ribbon, dan dock.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-x86_64.apk"
     }
 }
