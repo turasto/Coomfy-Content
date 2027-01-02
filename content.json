@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-02T01:41:57Z",
+    "updatedAt": "2027-01-02T03:52:50Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2254,
-        "versionName": "1.36.84",
+        "versionCode": 2255,
+        "versionName": "1.36.85",
         "mandatory": false,
-        "notes": "Coomfy 1.36.84! Feed YouTube kini lebih andal: kartu video menampilkan thumbnail, judul, channel, bisa diputar inline atau dibuka di YouTube, dan link rusak ditandai \"Video tidak tersedia\". Scroll Home lebih mulus tanpa lompat ke atas. Menu MySpace ditambahkan di Pintasan. Tampilan Coomfy Office mulai disesuaikan dengan desain baru: tab, ribbon, dan dock.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.84/Coomfy-1.36.84-x86_64.apk"
+        "notes": "Coomfy 1.36.85! Coomfy Office kini sesuai desain baru: Word dengan tab dan ribbon lengkap, Spreadsheet dengan tab, ribbon, formula bar, AutoSum, urutkan, panel Ringkasan/Detail, Presentasi dengan tab, panel Format, dan catatan pembicara, PDF terang dengan anotasi, komentar, dan zoom, Office Home seragam, serta Companion yang ikut diselaraskan. 2nd Brain kini punya tab Memori INGAT AKU: profil Kenali Saya, kontrol memori, tinjauan, arsip, ekspor, dan Lupakan.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-x86_64.apk"
     }
 }
