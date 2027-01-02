@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-02T03:52:50Z",
+    "updatedAt": "2027-01-02T06:22:45Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2255,
-        "versionName": "1.36.85",
+        "versionCode": 2256,
+        "versionName": "1.36.86",
         "mandatory": false,
-        "notes": "Coomfy 1.36.85! Coomfy Office kini sesuai desain baru: Word dengan tab dan ribbon lengkap, Spreadsheet dengan tab, ribbon, formula bar, AutoSum, urutkan, panel Ringkasan/Detail, Presentasi dengan tab, panel Format, dan catatan pembicara, PDF terang dengan anotasi, komentar, dan zoom, Office Home seragam, serta Companion yang ikut diselaraskan. 2nd Brain kini punya tab Memori INGAT AKU: profil Kenali Saya, kontrol memori, tinjauan, arsip, ekspor, dan Lupakan.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.85/Coomfy-1.36.85-x86_64.apk"
+        "notes": "Coomfy 1.36.86! Coomfy Office kini punya tombol Buka File dan menu Import & Convert yang menyatu di Coomfy Office (HP & tablet). Presentasi HP 16:9 dan tab tablet dirapikan. Get to Know Me di 2nd Brain terisi otomatis dari profil, minat, buku, dan memori INGAT AKU; datanya disembunyikan dan baru terlihat setelah membuka Pengaturan di Get to Know Me. Termasuk pembaruan Office mockup & Ingat Aku 1.36.85.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-x86_64.apk"
     }
 }
