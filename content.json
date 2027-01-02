@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-02T06:22:45Z",
+    "updatedAt": "2027-01-02T07:50:13Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2256,
-        "versionName": "1.36.86",
+        "versionCode": 2257,
+        "versionName": "1.36.87",
         "mandatory": false,
-        "notes": "Coomfy 1.36.86! Coomfy Office kini punya tombol Buka File dan menu Import & Convert yang menyatu di Coomfy Office (HP & tablet). Presentasi HP 16:9 dan tab tablet dirapikan. Get to Know Me di 2nd Brain terisi otomatis dari profil, minat, buku, dan memori INGAT AKU; datanya disembunyikan dan baru terlihat setelah membuka Pengaturan di Get to Know Me. Termasuk pembaruan Office mockup & Ingat Aku 1.36.85.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.86/Coomfy-1.36.86-x86_64.apk"
+        "notes": "Coomfy 1.36.87! Menu Komunitas kini fokus pada komunitas yang sudah diikuti: Cover Flow populer berbentuk kotak kecil (30% ukuran sebelumnya) yang otomatis bergeser berdasarkan anggota & aktivitas, filter Peta/List untuk daftar di bawahnya, dan tombol Explore untuk menjelajah komunitas yang belum diikuti dengan tampilan List, Cover Flow, atau Peta. Filter lama Semua/Tergabung/Belum dan Grid dihapus dari tampilan utama.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-x86_64.apk"
     }
 }
