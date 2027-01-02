@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-02T09:13:49Z",
+    "updatedAt": "2027-01-02T10:53:57Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2258,
-        "versionName": "1.36.88",
+        "versionCode": 2259,
+        "versionName": "1.36.89",
         "mandatory": false,
-        "notes": "Coomfy 1.36.88! Skor komunitas populer di menu Komunitas kini juga memperhitungkan aktivitas chat komunitas (pesan terbaru dan jumlah pesan), bukan hanya jumlah anggota, aktivitas feed, dan pengumuman. Cover Flow populer kotak kecil tetap otomatis bergeser, filter Peta/List dan halaman Explore tetap tersedia.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-x86_64.apk"
+        "notes": "Coomfy 1.36.89! Introduction baru memakai ilustrasi 3D profesional dengan teks dua bahasa (ID/EN) yang bisa diganti langsung. Menu Komunitas: Cover Flow bercermin, kartu daftar memakai banner/warna tema dengan badge angka (pengumuman, feed, chat, agenda, anggota) dan urutan aktivitas.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.89/Coomfy-1.36.89-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.89/Coomfy-1.36.89-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.89/Coomfy-1.36.89-x86_64.apk"
     }
 }
