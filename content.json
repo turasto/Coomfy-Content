@@ -1,15 +1,15 @@
 {
     "version": 2,
-    "updatedAt": "2027-01-02T07:50:13Z",
+    "updatedAt": "2027-01-02T09:13:49Z",
     "catalogUrl": "https://raw.githubusercontent.com/turasto/Coomfy-Content/main/catalog.json",
     "eventsApi": "https://nusaevent.nexolab.id/api",
     "app": {
-        "versionCode": 2257,
-        "versionName": "1.36.87",
+        "versionCode": 2258,
+        "versionName": "1.36.88",
         "mandatory": false,
-        "notes": "Coomfy 1.36.87! Menu Komunitas kini fokus pada komunitas yang sudah diikuti: Cover Flow populer berbentuk kotak kecil (30% ukuran sebelumnya) yang otomatis bergeser berdasarkan anggota & aktivitas, filter Peta/List untuk daftar di bawahnya, dan tombol Explore untuk menjelajah komunitas yang belum diikuti dengan tampilan List, Cover Flow, atau Peta. Filter lama Semua/Tergabung/Belum dan Grid dihapus dari tampilan utama.",
-        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-arm64-v8a.apk",
-        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-armeabi-v7a.apk",
-        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.87/Coomfy-1.36.87-x86_64.apk"
+        "notes": "Coomfy 1.36.88! Skor komunitas populer di menu Komunitas kini juga memperhitungkan aktivitas chat komunitas (pesan terbaru dan jumlah pesan), bukan hanya jumlah anggota, aktivitas feed, dan pengumuman. Cover Flow populer kotak kecil tetap otomatis bergeser, filter Peta/List dan halaman Explore tetap tersedia.",
+        "apkUrlArm64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-arm64-v8a.apk",
+        "apkUrlArmv7": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-armeabi-v7a.apk",
+        "apkUrlX64": "https://github.com/turasto/Coomfy-Content/releases/download/v1.36.88/Coomfy-1.36.88-x86_64.apk"
     }
 }
